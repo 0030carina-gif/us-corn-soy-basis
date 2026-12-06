@@ -1,397 +1,397 @@
 {
- "this_fri": "2026-11-27",
- "last_fri": "2026-11-20",
+ "this_fri": "2026-12-04",
+ "last_fri": "2026-11-27",
  "soy": {
   "country": {
    "AR": {
-    "cur": 8.5,
-    "chg": 0.0,
+    "cur": 14.0,
+    "chg": 5.0,
     "sheets": [
      {
       "sheet": "CountryElevators_DesArc",
       "cur": -35.0,
-      "cur_d": "2026-11-25",
+      "cur_d": "2026-12-03",
       "old": -35.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-25",
       "chg": 0.0
      },
      {
       "sheet": "CountryElevators_Elaine",
-      "cur": 42.0,
-      "cur_d": "2026-11-25",
-      "old": 38.0,
-      "old_d": "2026-11-20",
-      "chg": 4.0
+      "cur": 52.0,
+      "cur_d": "2026-12-03",
+      "old": 42.0,
+      "old_d": "2026-11-25",
+      "chg": 10.0
      },
      {
       "sheet": "CountryElevators_Helena",
-      "cur": 42.0,
-      "cur_d": "2026-11-25",
-      "old": 38.0,
-      "old_d": "2026-11-20",
-      "chg": 4.0
+      "cur": 52.0,
+      "cur_d": "2026-12-03",
+      "old": 42.0,
+      "old_d": "2026-11-25",
+      "chg": 10.0
      },
      {
       "sheet": "CountryElevators_Jonesboro",
       "cur": -45.0,
-      "cur_d": "2026-11-25",
+      "cur_d": "2026-12-03",
       "old": -45.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-25",
       "chg": 0.0
      },
      {
       "sheet": "CountryElevators_Osceola",
-      "cur": 37.0,
-      "cur_d": "2026-11-25",
-      "old": 35.0,
-      "old_d": "2026-11-20",
-      "chg": 2.0
+      "cur": 50.0,
+      "cur_d": "2026-12-03",
+      "old": 37.0,
+      "old_d": "2026-11-25",
+      "chg": 13.0
      },
      {
       "sheet": "CountryElevators_Pendleton",
       "cur": -20.0,
-      "cur_d": "2026-11-25",
+      "cur_d": "2026-12-03",
       "old": -20.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-25",
       "chg": 0.0
      },
      {
       "sheet": "CountryElevators_WestMemphis",
-      "cur": 38.0,
-      "cur_d": "2026-11-25",
+      "cur": 48.0,
+      "cur_d": "2026-12-03",
       "old": 38.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": 10.0
      },
      {
       "sheet": "CountryElevators_Wheatley",
       "cur": -30.0,
-      "cur_d": "2026-11-25",
+      "cur_d": "2026-12-03",
       "old": -30.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-25",
       "chg": 0.0
      }
     ]
    },
    "IL": {
-    "cur": -24.5,
-    "chg": 1.5,
+    "cur": -23.5,
+    "chg": 3.5,
     "sheets": [
      {
       "sheet": "CountryElevators_LittleEgypt",
-      "cur": 7.5,
-      "cur_d": "2026-11-27",
-      "old": 6.0,
-      "old_d": "2026-11-20",
-      "chg": 1.5
+      "cur": 16.0,
+      "cur_d": "2026-12-03",
+      "old": 7.5,
+      "old_d": "2026-11-27",
+      "chg": 8.5
      },
      {
       "sheet": "CountryElevators_North",
-      "cur": -51.0,
-      "cur_d": "2026-11-27",
-      "old": -52.0,
-      "old_d": "2026-11-20",
-      "chg": 1.0
+      "cur": -37.0,
+      "cur_d": "2026-12-03",
+      "old": -51.0,
+      "old_d": "2026-11-27",
+      "chg": 14.0
      },
      {
       "sheet": "CountryElevators_NorthCentral",
-      "cur": -29.0,
-      "cur_d": "2026-11-27",
-      "old": -28.0,
-      "old_d": "2026-11-20",
-      "chg": -1.0
+      "cur": -26.5,
+      "cur_d": "2026-12-03",
+      "old": -29.0,
+      "old_d": "2026-11-27",
+      "chg": 2.5
      },
      {
       "sheet": "CountryElevators_SouthCentral",
-      "cur": -24.5,
-      "cur_d": "2026-11-27",
-      "old": -25.5,
-      "old_d": "2026-11-20",
+      "cur": -23.5,
+      "cur_d": "2026-12-03",
+      "old": -24.5,
+      "old_d": "2026-11-27",
       "chg": 1.0
      },
      {
       "sheet": "CountryElevators_Southwest",
-      "cur": -8.0,
-      "cur_d": "2026-11-27",
-      "old": -12.0,
-      "old_d": "2026-11-20",
-      "chg": 4.0
+      "cur": -0.5,
+      "cur_d": "2026-12-03",
+      "old": -8.0,
+      "old_d": "2026-11-27",
+      "chg": 7.5
      },
      {
       "sheet": "CountryElevators_Wabash",
-      "cur": -22.5,
-      "cur_d": "2026-11-27",
-      "old": -27.5,
-      "old_d": "2026-11-20",
-      "chg": 5.0
+      "cur": -20.0,
+      "cur_d": "2026-12-03",
+      "old": -22.5,
+      "old_d": "2026-11-27",
+      "chg": 2.5
      },
      {
       "sheet": "CountryElevators_West",
-      "cur": -32.5,
-      "cur_d": "2026-11-27",
-      "old": -38.0,
-      "old_d": "2026-11-20",
-      "chg": 5.5
+      "cur": -29.0,
+      "cur_d": "2026-12-03",
+      "old": -32.5,
+      "old_d": "2026-11-27",
+      "chg": 3.5
      }
     ]
    },
    "IA": {
-    "cur": -71.5,
-    "chg": 0.0,
+    "cur": -65.75,
+    "chg": 3.75,
     "sheets": [
      {
       "sheet": "Country_NorthCentral",
-      "cur": -74.5,
-      "cur_d": "2026-11-24",
+      "cur": -70.5,
+      "cur_d": "2026-12-03",
       "old": -74.5,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-24",
+      "chg": 4.0
      },
      {
       "sheet": "Country_Northeast",
-      "cur": -70.5,
-      "cur_d": "2026-11-24",
-      "old": -71.0,
-      "old_d": "2026-11-20",
-      "chg": 0.5
+      "cur": -68.5,
+      "cur_d": "2026-12-03",
+      "old": -70.5,
+      "old_d": "2026-11-24",
+      "chg": 2.0
      },
      {
       "sheet": "Country_Northwest",
-      "cur": -66.0,
-      "cur_d": "2026-11-24",
-      "old": -67.5,
-      "old_d": "2026-11-20",
-      "chg": 1.5
+      "cur": -63.0,
+      "cur_d": "2026-12-03",
+      "old": -66.0,
+      "old_d": "2026-11-24",
+      "chg": 3.0
      },
      {
       "sheet": "Country_SouthCentral",
-      "cur": -77.5,
-      "cur_d": "2026-11-24",
+      "cur": -61.5,
+      "cur_d": "2026-12-03",
       "old": -77.5,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-24",
+      "chg": 16.0
      },
      {
       "sheet": "Country_Southeast",
-      "cur": -61.5,
-      "cur_d": "2026-11-24",
+      "cur": -55.5,
+      "cur_d": "2026-12-03",
       "old": -61.5,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-24",
+      "chg": 6.0
      },
      {
       "sheet": "Country_Southwest",
-      "cur": -72.5,
-      "cur_d": "2026-11-24",
+      "cur": -69.0,
+      "cur_d": "2026-12-03",
       "old": -72.5,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-24",
+      "chg": 3.5
      }
     ]
    },
    "KS": {
-    "cur": -93.75,
-    "chg": 0.0,
+    "cur": -81.25,
+    "chg": 2.5,
     "sheets": [
      {
       "sheet": "Country_Northwest",
-      "cur": -95.0,
-      "cur_d": "2026-11-25",
+      "cur": -70.0,
+      "cur_d": "2026-12-03",
       "old": -95.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": 25.0
      },
      {
       "sheet": "Country_South",
-      "cur": -75.0,
-      "cur_d": "2026-11-25",
-      "old": -85.0,
-      "old_d": "2026-11-20",
-      "chg": 10.0
+      "cur": -70.0,
+      "cur_d": "2026-12-03",
+      "old": -75.0,
+      "old_d": "2026-11-25",
+      "chg": 5.0
      },
      {
       "sheet": "Country_Southwest",
       "cur": -92.5,
-      "cur_d": "2026-11-25",
+      "cur_d": "2026-12-03",
       "old": -92.5,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-25",
       "chg": 0.0
      },
      {
       "sheet": "Country_West",
       "cur": -110.0,
-      "cur_d": "2026-11-25",
+      "cur_d": "2026-12-03",
       "old": -110.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-25",
       "chg": 0.0
      }
     ]
    },
    "KY": {
     "cur": -45.0,
-    "chg": 0.0,
+    "chg": 8.0,
     "sheets": [
      {
       "sheet": "Country_Bluegrass",
-      "cur": -72.0,
-      "cur_d": "2026-11-25",
+      "cur": -50.0,
+      "cur_d": "2026-12-03",
       "old": -72.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": 22.0
      },
      {
       "sheet": "Country_GreenRiver",
       "cur": -45.0,
-      "cur_d": "2026-11-25",
+      "cur_d": "2026-12-03",
       "old": -45.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-25",
       "chg": 0.0
      },
      {
       "sheet": "Country_Louisville",
       "cur": -63.0,
-      "cur_d": "2026-11-25",
+      "cur_d": "2026-12-03",
       "old": -63.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-25",
       "chg": 0.0
      },
      {
       "sheet": "Country_Pennyrile",
-      "cur": 0.5,
-      "cur_d": "2026-11-25",
-      "old": -2.5,
-      "old_d": "2026-11-20",
-      "chg": 3.0
+      "cur": 9.5,
+      "cur_d": "2026-12-03",
+      "old": 0.5,
+      "old_d": "2026-11-25",
+      "chg": 9.0
      },
      {
       "sheet": "Country_Purchase",
-      "cur": 20.0,
-      "cur_d": "2026-11-25",
+      "cur": 28.0,
+      "cur_d": "2026-12-03",
       "old": 20.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": 8.0
      }
     ]
    },
    "MN": {
-    "cur": -67.0,
-    "chg": -0.5,
+    "cur": -61.0,
+    "chg": 6.0,
     "sheets": [
      {
       "sheet": "Country_South",
-      "cur": -67.0,
-      "cur_d": "2026-11-25",
-      "old": -66.5,
-      "old_d": "2026-11-20",
-      "chg": -0.5
+      "cur": -61.0,
+      "cur_d": "2026-12-03",
+      "old": -67.0,
+      "old_d": "2026-11-25",
+      "chg": 6.0
      }
     ]
    },
    "MO": {
-    "cur": -41.5,
-    "chg": 0.0,
+    "cur": -36.5,
+    "chg": 4.0,
     "sheets": [
      {
       "sheet": "Country_Central",
       "cur": -30.0,
-      "cur_d": "2026-11-25",
+      "cur_d": "2026-12-03",
       "old": -30.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-25",
       "chg": 0.0
      },
      {
       "sheet": "Country_NorthCentral",
-      "cur": -43.0,
-      "cur_d": "2026-11-25",
+      "cur": -40.0,
+      "cur_d": "2026-12-03",
       "old": -43.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": 3.0
      },
      {
       "sheet": "Country_Northeast",
-      "cur": -40.0,
-      "cur_d": "2026-11-25",
-      "old": -31.0,
-      "old_d": "2026-11-20",
-      "chg": -9.0
+      "cur": -33.0,
+      "cur_d": "2026-12-03",
+      "old": -40.0,
+      "old_d": "2026-11-25",
+      "chg": 7.0
      },
      {
       "sheet": "Country_Northwest",
       "cur": -47.5,
-      "cur_d": "2026-11-25",
+      "cur_d": "2026-12-03",
       "old": -47.5,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-25",
       "chg": 0.0
      },
      {
       "sheet": "Country_Southwest",
-      "cur": -47.5,
-      "cur_d": "2026-11-25",
-      "old": -45.0,
-      "old_d": "2026-11-20",
-      "chg": -2.5
+      "cur": -42.5,
+      "cur_d": "2026-12-03",
+      "old": -47.5,
+      "old_d": "2026-11-25",
+      "chg": 5.0
      },
      {
       "sheet": "Country_WestCentral",
-      "cur": -37.5,
-      "cur_d": "2026-11-25",
+      "cur": -25.0,
+      "cur_d": "2026-12-03",
       "old": -37.5,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": 12.5
      }
     ]
    },
    "NE": {
-    "cur": -83.75,
-    "chg": 0.0,
+    "cur": -81.25,
+    "chg": 5.0,
     "sheets": [
      {
       "sheet": "Country_Central",
-      "cur": -85.0,
-      "cur_d": "2026-11-25",
-      "old": -90.0,
-      "old_d": "2026-11-20",
+      "cur": -80.0,
+      "cur_d": "2026-12-03",
+      "old": -85.0,
+      "old_d": "2026-11-25",
       "chg": 5.0
      },
      {
       "sheet": "Country_East",
-      "cur": -81.0,
-      "cur_d": "2026-11-25",
-      "old": -83.5,
-      "old_d": "2026-11-20",
-      "chg": 2.5
+      "cur": -76.0,
+      "cur_d": "2026-12-03",
+      "old": -81.0,
+      "old_d": "2026-11-25",
+      "chg": 5.0
      },
      {
       "sheet": "Country_Northwest",
-      "cur": -122.5,
-      "cur_d": "2026-11-25",
+      "cur": -120.0,
+      "cur_d": "2026-12-03",
       "old": -122.5,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": 2.5
      },
      {
       "sheet": "Country_South",
       "cur": -82.5,
-      "cur_d": "2026-11-25",
+      "cur_d": "2026-12-03",
       "old": -82.5,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-25",
       "chg": 0.0
      },
      {
       "sheet": "Country_Southeast",
-      "cur": -73.5,
-      "cur_d": "2026-11-25",
+      "cur": -67.5,
+      "cur_d": "2026-12-03",
       "old": -73.5,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": 6.0
      },
      {
       "sheet": "Country_Southwest",
-      "cur": -97.5,
-      "cur_d": "2026-11-25",
+      "cur": -92.5,
+      "cur_d": "2026-12-03",
       "old": -97.5,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": 5.0
      }
     ]
    },
@@ -402,144 +402,144 @@
      {
       "sheet": "Country_Central",
       "cur": -40.0,
-      "cur_d": "2026-11-25",
+      "cur_d": "2026-12-03",
       "old": -40.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-25",
       "chg": 0.0
      },
      {
       "sheet": "Country_Southeast",
       "cur": -50.0,
-      "cur_d": "2026-11-25",
-      "old": -45.0,
-      "old_d": "2026-11-20",
-      "chg": -5.0
+      "cur_d": "2026-12-03",
+      "old": -50.0,
+      "old_d": "2026-11-25",
+      "chg": 0.0
      },
      {
       "sheet": "Country_West",
       "cur": -65.0,
-      "cur_d": "2026-11-25",
+      "cur_d": "2026-12-03",
       "old": -65.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-25",
       "chg": 0.0
      },
      {
       "sheet": "Country_Calypso",
       "cur": -30.0,
-      "cur_d": "2026-11-25",
+      "cur_d": "2026-12-03",
       "old": -30.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-25",
       "chg": 0.0
      },
      {
       "sheet": "Country_Clinton",
       "cur": -30.0,
-      "cur_d": "2026-11-25",
+      "cur_d": "2026-12-03",
       "old": -30.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-25",
       "chg": 0.0
      },
      {
       "sheet": "Country_ElizabethCity",
       "cur": -35.0,
-      "cur_d": "2026-11-25",
+      "cur_d": "2026-12-03",
       "old": -35.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-25",
       "chg": 0.0
      },
      {
       "sheet": "Country_FourOaks",
       "cur": -30.0,
-      "cur_d": "2026-11-25",
+      "cur_d": "2026-12-03",
       "old": -30.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-25",
       "chg": 0.0
      },
      {
       "sheet": "Country_Hobbsville",
       "cur": 0.0,
-      "cur_d": "2026-11-25",
+      "cur_d": "2026-12-03",
       "old": 0.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-25",
       "chg": 0.0
      },
      {
       "sheet": "Country_Walstonburg",
       "cur": -40.0,
-      "cur_d": "2026-11-25",
+      "cur_d": "2026-12-03",
       "old": -40.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-25",
       "chg": 0.0
      },
      {
       "sheet": "Country_Bladenboro",
       "cur": -10.0,
-      "cur_d": "2026-11-25",
+      "cur_d": "2026-12-03",
       "old": -10.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-25",
       "chg": 0.0
      },
      {
       "sheet": "Country_RedSprings",
       "cur": -10.0,
-      "cur_d": "2026-11-25",
+      "cur_d": "2026-12-03",
       "old": -10.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-25",
       "chg": 0.0
      },
      {
       "sheet": "Country_Warsaw",
       "cur": -45.0,
-      "cur_d": "2026-11-25",
+      "cur_d": "2026-12-03",
       "old": -45.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-25",
       "chg": 0.0
      }
     ]
    },
    "ND": {
-    "cur": -77.5,
-    "chg": 7.5,
+    "cur": -62.5,
+    "chg": 15.0,
     "sheets": [
      {
       "sheet": "CountryElevators_Central",
-      "cur": -65.0,
-      "cur_d": "2026-11-25",
-      "old": -75.0,
-      "old_d": "2026-11-20",
+      "cur": -55.0,
+      "cur_d": "2026-12-03",
+      "old": -65.0,
+      "old_d": "2026-11-25",
       "chg": 10.0
      },
      {
       "sheet": "CountryElevators_EastCentral",
-      "cur": -67.5,
-      "cur_d": "2026-11-25",
-      "old": -75.0,
-      "old_d": "2026-11-20",
+      "cur": -60.0,
+      "cur_d": "2026-12-03",
+      "old": -67.5,
+      "old_d": "2026-11-25",
       "chg": 7.5
      },
      {
       "sheet": "CountryElevators_NorthCentral",
-      "cur": -77.5,
-      "cur_d": "2026-11-25",
-      "old": -85.0,
-      "old_d": "2026-11-20",
-      "chg": 7.5
+      "cur": -62.5,
+      "cur_d": "2026-12-03",
+      "old": -77.5,
+      "old_d": "2026-11-25",
+      "chg": 15.0
      },
      {
       "sheet": "CountryElevators_Northeast",
-      "cur": -100.0,
-      "cur_d": "2026-11-25",
+      "cur": -85.0,
+      "cur_d": "2026-12-03",
       "old": -100.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": 15.0
      },
      {
       "sheet": "CountryElevators_Northwest",
-      "cur": -100.0,
-      "cur_d": "2026-11-25",
+      "cur": -75.0,
+      "cur_d": "2026-12-03",
       "old": -100.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": 25.0
      }
     ]
    },
@@ -550,141 +550,141 @@
      {
       "sheet": "Country_Central",
       "cur": -48.0,
-      "cur_d": "2026-11-25",
+      "cur_d": "2026-12-03",
       "old": -48.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-25",
       "chg": 0.0
      },
      {
       "sheet": "Country_NorthCentral",
       "cur": -50.0,
-      "cur_d": "2026-11-25",
+      "cur_d": "2026-12-03",
       "old": -50.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-25",
       "chg": 0.0
      },
      {
       "sheet": "Country_Northwest",
       "cur": -65.0,
-      "cur_d": "2026-11-25",
+      "cur_d": "2026-12-03",
       "old": -65.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-25",
       "chg": 0.0
      },
      {
       "sheet": "Country_West",
       "cur": -70.0,
-      "cur_d": "2026-11-25",
+      "cur_d": "2026-12-03",
       "old": -70.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-25",
       "chg": 0.0
      },
      {
       "sheet": "Country_Manchester",
-      "cur": -50.0,
-      "cur_d": "2026-11-25",
+      "cur": -45.0,
+      "cur_d": "2026-12-03",
       "old": -50.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": 5.0
      },
      {
       "sheet": "Country_Medford",
       "cur": -50.0,
-      "cur_d": "2026-11-25",
+      "cur_d": "2026-12-03",
       "old": -50.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-25",
       "chg": 0.0
      },
      {
       "sheet": "Country_PoncaCity",
       "cur": -50.0,
-      "cur_d": "2026-11-25",
+      "cur_d": "2026-12-03",
       "old": -50.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-25",
       "chg": 0.0
      }
     ]
    },
    "SD": {
-    "cur": -72.5,
-    "chg": 5.0,
+    "cur": -62.5,
+    "chg": 6.5,
     "sheets": [
      {
       "sheet": "CountryElevators_Central",
-      "cur": -80.0,
-      "cur_d": "2026-11-25",
-      "old": -85.0,
-      "old_d": "2026-11-20",
-      "chg": 5.0
+      "cur": -70.0,
+      "cur_d": "2026-12-03",
+      "old": -80.0,
+      "old_d": "2026-11-25",
+      "chg": 10.0
      },
      {
       "sheet": "CountryElevators_EastCentral",
-      "cur": -64.0,
-      "cur_d": "2026-11-25",
+      "cur": -57.5,
+      "cur_d": "2026-12-03",
       "old": -64.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": 6.5
      },
      {
       "sheet": "CountryElevators_NorthCentral",
-      "cur": -72.5,
-      "cur_d": "2026-11-25",
-      "old": -77.5,
-      "old_d": "2026-11-20",
-      "chg": 5.0
+      "cur": -62.5,
+      "cur_d": "2026-12-03",
+      "old": -72.5,
+      "old_d": "2026-11-25",
+      "chg": 10.0
      },
      {
       "sheet": "CountryElevators_Northeast",
-      "cur": -85.0,
-      "cur_d": "2026-11-25",
-      "old": -90.0,
-      "old_d": "2026-11-20",
+      "cur": -80.0,
+      "cur_d": "2026-12-03",
+      "old": -85.0,
+      "old_d": "2026-11-25",
       "chg": 5.0
      },
      {
       "sheet": "CountryElevators_Southeast",
-      "cur": -57.0,
-      "cur_d": "2026-11-25",
-      "old": -2.5,
-      "old_d": "2026-11-20",
-      "chg": -54.5
+      "cur": -55.5,
+      "cur_d": "2026-12-03",
+      "old": -57.0,
+      "old_d": "2026-11-25",
+      "chg": 1.5
      }
     ]
    },
    "TN": {
-    "cur": 1.25,
-    "chg": 6.25,
+    "cur": 6.25,
+    "chg": 2.5,
     "sheets": [
      {
       "sheet": "Country_NorthCentral",
-      "cur": -7.5,
-      "cur_d": "2026-11-25",
+      "cur": 2.5,
+      "cur_d": "2026-12-03",
       "old": -7.5,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": 10.0
      },
      {
       "sheet": "Country_Northwest",
       "cur": -15.0,
-      "cur_d": "2026-11-25",
-      "old": -22.5,
-      "old_d": "2026-11-20",
-      "chg": 7.5
+      "cur_d": "2026-12-03",
+      "old": -15.0,
+      "old_d": "2026-11-25",
+      "chg": 0.0
      },
      {
       "sheet": "Country_SouthCentral",
       "cur": 10.0,
-      "cur_d": "2026-11-25",
-      "old": 0.0,
-      "old_d": "2026-11-20",
-      "chg": 10.0
+      "cur_d": "2026-12-03",
+      "old": 10.0,
+      "old_d": "2026-11-25",
+      "chg": 0.0
      },
      {
       "sheet": "Country_WestCentral",
-      "cur": 10.0,
-      "cur_d": "2026-11-25",
-      "old": 5.0,
-      "old_d": "2026-11-20",
+      "cur": 15.0,
+      "cur_d": "2026-12-03",
+      "old": 10.0,
+      "old_d": "2026-11-25",
       "chg": 5.0
      }
     ]
@@ -696,193 +696,193 @@
      {
       "sheet": "Country_HarrisonburgArea",
       "cur": -75.0,
-      "cur_d": "2026-11-24",
+      "cur_d": "2026-12-03",
       "old": -75.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-24",
       "chg": 0.0
      },
      {
       "sheet": "Country_MiddlePeninsulaArea",
       "cur": -45.0,
-      "cur_d": "2026-11-24",
+      "cur_d": "2026-12-03",
       "old": -45.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-24",
       "chg": 0.0
      },
      {
       "sheet": "Country_NorfolkProducerArea",
       "cur": 0.0,
-      "cur_d": "2026-11-24",
+      "cur_d": "2026-12-03",
       "old": 0.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-24",
       "chg": 0.0
      },
      {
       "sheet": "Country_PetersburgArea",
       "cur": -15.0,
-      "cur_d": "2026-11-24",
+      "cur_d": "2026-12-03",
       "old": -15.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-24",
       "chg": 0.0
      },
      {
       "sheet": "Country_VAEasternShoreArea",
       "cur": -99.0,
-      "cur_d": "2026-11-24",
+      "cur_d": "2026-12-03",
       "old": -99.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-24",
       "chg": 0.0
      },
      {
       "sheet": "Country_WakefieldArea",
-      "cur": 0.0,
-      "cur_d": "2026-11-24",
+      "cur": 2.5,
+      "cur_d": "2026-12-03",
       "old": 0.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-24",
+      "chg": 2.5
      }
     ]
    }
   },
   "barge": {
    "IL": {
-    "cur": 5.0,
-    "chg": -1.0,
+    "cur": 12.0,
+    "chg": 5.0,
     "sheets": [
      {
       "sheet": "BargeLoadingElevators_Mississip",
-      "cur": 39.0,
-      "cur_d": "2026-11-27",
-      "old": 40.0,
-      "old_d": "2026-11-20",
-      "chg": -1.0
+      "cur": 44.0,
+      "cur_d": "2026-12-03",
+      "old": 39.0,
+      "old_d": "2026-11-27",
+      "chg": 5.0
      },
      {
       "sheet": "BargeLoadingElevators_NorthIlli",
-      "cur": 0.0,
-      "cur_d": "2026-11-27",
-      "old": 1.0,
-      "old_d": "2026-11-20",
-      "chg": -1.0
+      "cur": 5.0,
+      "cur_d": "2026-12-03",
+      "old": 0.0,
+      "old_d": "2026-11-27",
+      "chg": 5.0
      },
      {
       "sheet": "BargeLoadingElevators_SouthIlli",
-      "cur": 5.0,
-      "cur_d": "2026-11-27",
-      "old": 2.0,
-      "old_d": "2026-11-20",
-      "chg": 3.0
+      "cur": 12.0,
+      "cur_d": "2026-12-03",
+      "old": 5.0,
+      "old_d": "2026-11-27",
+      "chg": 7.0
      }
     ]
    },
    "KY": {
-    "cur": 20.5,
-    "chg": 3.5,
+    "cur": 27.5,
+    "chg": 9.0,
     "sheets": [
      {
       "sheet": "Barge_OhioRiverLower",
-      "cur": 20.5,
-      "cur_d": "2026-11-25",
-      "old": 15.5,
-      "old_d": "2026-11-20",
-      "chg": 5.0
+      "cur": 27.5,
+      "cur_d": "2026-12-03",
+      "old": 20.5,
+      "old_d": "2026-11-25",
+      "chg": 7.0
      },
      {
       "sheet": "Barge_OhioRiverUpper",
-      "cur": 8.0,
-      "cur_d": "2026-11-25",
-      "old": 7.5,
-      "old_d": "2026-11-20",
-      "chg": 0.5
+      "cur": 17.0,
+      "cur_d": "2026-12-03",
+      "old": 8.0,
+      "old_d": "2026-11-25",
+      "chg": 9.0
      },
      {
       "sheet": "Barge_Purchase",
-      "cur": 26.5,
-      "cur_d": "2026-11-25",
-      "old": 23.0,
-      "old_d": "2026-11-20",
-      "chg": 3.5
+      "cur": 36.0,
+      "cur_d": "2026-12-03",
+      "old": 26.5,
+      "old_d": "2026-11-25",
+      "chg": 9.5
      }
     ]
    },
    "MN": {
-    "cur": -34.0,
-    "chg": 0.0,
+    "cur": -37.5,
+    "chg": -3.5,
     "sheets": [
      {
       "sheet": "Barge_NorthIowaMSRiver",
-      "cur": -34.0,
-      "cur_d": "2026-11-25",
-      "old": -35.0,
-      "old_d": "2026-11-20",
-      "chg": 1.0
+      "cur": -37.5,
+      "cur_d": "2026-12-03",
+      "old": -34.0,
+      "old_d": "2026-11-25",
+      "chg": -3.5
      },
      {
       "sheet": "Barge_SouthIowaMSRiver",
-      "cur": -19.0,
-      "cur_d": "2026-11-25",
+      "cur": -17.5,
+      "cur_d": "2026-12-03",
       "old": -19.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": 1.5
      },
      {
       "sheet": "Barge_SouthMinnesotaMSRiver",
-      "cur": -44.0,
-      "cur_d": "2026-11-25",
+      "cur": -48.0,
+      "cur_d": "2026-12-02",
       "old": -44.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": -4.0
      }
     ]
    },
    "MO": {
-    "cur": 15.0,
+    "cur": 17.5,
     "chg": 2.5,
     "sheets": [
      {
       "sheet": "Barge_NortheastMissouriMSRiver",
-      "cur": -7.5,
-      "cur_d": "2026-11-25",
-      "old": -9.5,
-      "old_d": "2026-11-20",
-      "chg": 2.0
+      "cur": -8.0,
+      "cur_d": "2026-12-03",
+      "old": -7.5,
+      "old_d": "2026-11-25",
+      "chg": -0.5
      },
      {
       "sheet": "Barge_SoutheastMissouriMSRiver",
-      "cur": 37.5,
-      "cur_d": "2026-11-25",
-      "old": 34.5,
-      "old_d": "2026-11-20",
-      "chg": 3.0
+      "cur": 43.0,
+      "cur_d": "2026-12-03",
+      "old": 37.5,
+      "old_d": "2026-11-25",
+      "chg": 5.5
      }
     ]
    },
    "TN": {
-    "cur": 40.0,
-    "chg": 2.5,
+    "cur": 46.0,
+    "chg": 6.0,
     "sheets": [
      {
       "sheet": "Barge_MississippiRiver",
-      "cur": 40.0,
-      "cur_d": "2026-11-25",
-      "old": 37.5,
-      "old_d": "2026-11-20",
-      "chg": 2.5
+      "cur": 46.0,
+      "cur_d": "2026-12-03",
+      "old": 40.0,
+      "old_d": "2026-11-25",
+      "chg": 6.0
      }
     ]
    }
   },
   "export": {
    "LA": {
-    "cur": 107.0,
+    "cur": 114.0,
     "chg": 7.0,
     "sheets": [
      {
       "sheet": "Soybeans_GulfCoastPortsLA",
-      "cur": 107.0,
-      "cur_d": "2026-11-25",
-      "old": 100.0,
-      "old_d": "2026-11-20",
+      "cur": 114.0,
+      "cur_d": "2026-12-03",
+      "old": 107.0,
+      "old_d": "2026-11-25",
       "chg": 7.0
      }
     ]
@@ -896,90 +896,90 @@
      {
       "sheet": "MillsandProcessors_Stuttgart",
       "cur": -20.0,
-      "cur_d": "2026-11-25",
+      "cur_d": "2026-12-03",
       "old": -20.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-25",
       "chg": 0.0
      }
     ]
    },
    "IL": {
-    "cur": 17.0,
-    "chg": 3.0,
+    "cur": 16.5,
+    "chg": -0.5,
     "sheets": [
      {
       "sheet": "MillsandProcessors_Central",
-      "cur": 17.0,
-      "cur_d": "2026-11-27",
-      "old": 14.0,
-      "old_d": "2026-11-20",
-      "chg": 3.0
+      "cur": 16.5,
+      "cur_d": "2026-12-03",
+      "old": 17.0,
+      "old_d": "2026-11-27",
+      "chg": -0.5
      }
     ]
    },
    "IA": {
-    "cur": -32.5,
-    "chg": 0.0,
+    "cur": -40.0,
+    "chg": -7.5,
     "sheets": [
      {
       "sheet": "MillsProc",
-      "cur": -32.5,
-      "cur_d": "2026-11-24",
+      "cur": -40.0,
+      "cur_d": "2026-12-03",
       "old": -32.5,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-24",
+      "chg": -7.5
      }
     ]
    },
    "KS": {
-    "cur": 5.0,
+    "cur": 35.0,
     "chg": 0.0,
     "sheets": [
      {
       "sheet": "MillsProc_East",
       "cur": 5.0,
-      "cur_d": "2026-11-25",
-      "old": 30.0,
-      "old_d": "2026-11-20",
-      "chg": -25.0
+      "cur_d": "2026-12-03",
+      "old": 5.0,
+      "old_d": "2026-11-25",
+      "chg": 0.0
      },
      {
       "sheet": "MillsProc_South",
-      "cur": 45.0,
-      "cur_d": "2026-11-25",
+      "cur": 35.0,
+      "cur_d": "2026-12-03",
       "old": 45.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
-     },
-     {
-      "sheet": "MillsProc_Southeast",
-      "cur": 5.0,
-      "cur_d": "2026-11-25",
-      "old": 5.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
-     }
-    ]
-   },
-   "NC": {
-    "cur": 12.5,
-    "chg": 0.0,
-    "sheets": [
-     {
-      "sheet": "MillsProc_Northeast",
-      "cur": -10.0,
-      "cur_d": "2026-11-25",
-      "old": -10.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": -10.0
      },
      {
       "sheet": "MillsProc_Southeast",
       "cur": 35.0,
-      "cur_d": "2026-11-25",
-      "old": 35.0,
-      "old_d": "2026-11-20",
+      "cur_d": "2026-12-03",
+      "old": 5.0,
+      "old_d": "2026-11-25",
+      "chg": 30.0
+     }
+    ]
+   },
+   "NC": {
+    "cur": 17.5,
+    "chg": 5.0,
+    "sheets": [
+     {
+      "sheet": "MillsProc_Northeast",
+      "cur": -10.0,
+      "cur_d": "2026-12-03",
+      "old": -10.0,
+      "old_d": "2026-11-25",
       "chg": 0.0
+     },
+     {
+      "sheet": "MillsProc_Southeast",
+      "cur": 45.0,
+      "cur_d": "2026-12-03",
+      "old": 35.0,
+      "old_d": "2026-11-25",
+      "chg": 10.0
      }
     ]
    }
@@ -988,959 +988,879 @@
  "corn": {
   "country": {
    "AR": {
-    "cur": 31.0,
-    "chg": 5.0,
+    "cur": 37.0,
+    "chg": 6.0,
     "sheets": [
      {
       "sheet": "Country_Elaine",
-      "cur": 31.0,
-      "cur_d": "2026-11-25",
-      "old": 26.0,
-      "old_d": "2026-11-20",
-      "chg": 5.0
+      "cur": 37.0,
+      "cur_d": "2026-12-03",
+      "old": 31.0,
+      "old_d": "2026-11-25",
+      "chg": 6.0
      },
      {
       "sheet": "Country_Helena",
-      "cur": 31.0,
-      "cur_d": "2026-11-25",
-      "old": 26.0,
-      "old_d": "2026-11-20",
-      "chg": 5.0
-     },
-     {
-      "sheet": "Country_WestMemphis",
-      "cur": 30.0,
-      "cur_d": "2026-11-25",
-      "old": 32.0,
-      "old_d": "2026-11-20",
-      "chg": -2.0
+      "cur": 37.0,
+      "cur_d": "2026-12-03",
+      "old": 31.0,
+      "old_d": "2026-11-25",
+      "chg": 6.0
      }
     ]
    },
    "CO": {
-    "cur": 29.5,
-    "chg": 0.0,
+    "cur": 23.0,
+    "chg": -0.25,
     "sheets": [
      {
       "sheet": "Country_East",
-      "cur": 31.5,
-      "cur_d": "2026-11-25",
+      "cur": 28.5,
+      "cur_d": "2026-12-03",
       "old": 31.5,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": -3.0
      },
      {
       "sheet": "Country_NorthCentral",
-      "cur": 70.0,
-      "cur_d": "2026-11-25",
-      "old": 85.0,
-      "old_d": "2026-11-20",
-      "chg": -15.0
+      "cur": 80.0,
+      "cur_d": "2026-12-03",
+      "old": 70.0,
+      "old_d": "2026-11-25",
+      "chg": 10.0
      },
      {
       "sheet": "Country_Northeast",
-      "cur": 27.5,
-      "cur_d": "2026-11-25",
+      "cur": 17.5,
+      "cur_d": "2026-12-03",
       "old": 27.5,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": -10.0
      },
      {
       "sheet": "Country_Southeast",
-      "cur": -10.0,
-      "cur_d": "2026-11-25",
-      "old": -20.0,
-      "old_d": "2026-11-20",
-      "chg": 10.0
+      "cur": -7.5,
+      "cur_d": "2026-12-03",
+      "old": -10.0,
+      "old_d": "2026-11-25",
+      "chg": 2.5
      }
     ]
    },
    "IL": {
-    "cur": -20.0,
-    "chg": -3.0,
+    "cur": -24.5,
+    "chg": -4.5,
     "sheets": [
      {
       "sheet": "Country_LittleEgypt",
-      "cur": 3.0,
-      "cur_d": "2026-11-27",
-      "old": 1.5,
-      "old_d": "2026-11-20",
-      "chg": 1.5
+      "cur": -7.5,
+      "cur_d": "2026-12-03",
+      "old": 3.0,
+      "old_d": "2026-11-27",
+      "chg": -10.5
      },
      {
       "sheet": "Country_North",
-      "cur": -24.5,
-      "cur_d": "2026-11-27",
-      "old": -25.0,
-      "old_d": "2026-11-20",
-      "chg": 0.5
+      "cur": -29.0,
+      "cur_d": "2026-12-03",
+      "old": -24.5,
+      "old_d": "2026-11-27",
+      "chg": -4.5
      },
      {
       "sheet": "Country_NorthCentral",
-      "cur": -20.0,
-      "cur_d": "2026-11-27",
+      "cur": -24.5,
+      "cur_d": "2026-12-03",
       "old": -20.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-27",
+      "chg": -4.5
      },
      {
       "sheet": "Country_SouthCentral",
-      "cur": -22.0,
-      "cur_d": "2026-11-27",
-      "old": -17.0,
-      "old_d": "2026-11-20",
-      "chg": -5.0
-     },
-     {
-      "sheet": "Country_Southwest",
-      "cur": -20.0,
-      "cur_d": "2026-11-27",
-      "old": -17.0,
-      "old_d": "2026-11-20",
+      "cur": -25.0,
+      "cur_d": "2026-12-03",
+      "old": -22.0,
+      "old_d": "2026-11-27",
       "chg": -3.0
      },
      {
+      "sheet": "Country_Southwest",
+      "cur": -24.5,
+      "cur_d": "2026-12-03",
+      "old": -20.0,
+      "old_d": "2026-11-27",
+      "chg": -4.5
+     },
+     {
       "sheet": "Country_Wabash",
-      "cur": -14.0,
-      "cur_d": "2026-11-27",
-      "old": -9.0,
-      "old_d": "2026-11-20",
-      "chg": -5.0
+      "cur": -16.5,
+      "cur_d": "2026-12-03",
+      "old": -14.0,
+      "old_d": "2026-11-27",
+      "chg": -2.5
      },
      {
       "sheet": "Country_West",
       "cur": -34.0,
-      "cur_d": "2026-11-27",
-      "old": -27.0,
-      "old_d": "2026-11-20",
-      "chg": -7.0
+      "cur_d": "2026-12-03",
+      "old": -34.0,
+      "old_d": "2026-11-27",
+      "chg": 0.0
      }
     ]
    },
    "IA": {
     "cur": -37.0,
-    "chg": -4.25,
+    "chg": -2.5,
     "sheets": [
      {
       "sheet": "Country_NorthCentral",
-      "cur": -41.0,
-      "cur_d": "2026-11-24",
-      "old": -35.0,
-      "old_d": "2026-11-20",
-      "chg": -6.0
+      "cur": -42.5,
+      "cur_d": "2026-12-03",
+      "old": -41.0,
+      "old_d": "2026-11-24",
+      "chg": -1.5
      },
      {
       "sheet": "Country_Northeast",
-      "cur": -41.0,
-      "cur_d": "2026-11-24",
-      "old": -43.0,
-      "old_d": "2026-11-20",
-      "chg": 2.0
+      "cur": -48.0,
+      "cur_d": "2026-12-03",
+      "old": -41.0,
+      "old_d": "2026-11-24",
+      "chg": -7.0
      },
      {
       "sheet": "Country_Northwest",
-      "cur": -35.0,
-      "cur_d": "2026-11-24",
-      "old": -30.0,
-      "old_d": "2026-11-20",
-      "chg": -5.0
-     },
-     {
-      "sheet": "Country_SouthCentral",
-      "cur": -39.0,
-      "cur_d": "2026-11-24",
-      "old": -31.5,
-      "old_d": "2026-11-20",
-      "chg": -7.5
-     },
-     {
-      "sheet": "Country_Southeast",
-      "cur": -35.0,
-      "cur_d": "2026-11-24",
-      "old": -31.5,
-      "old_d": "2026-11-20",
+      "cur": -38.5,
+      "cur_d": "2026-12-03",
+      "old": -35.0,
+      "old_d": "2026-11-24",
       "chg": -3.5
      },
      {
+      "sheet": "Country_SouthCentral",
+      "cur": -33.5,
+      "cur_d": "2026-12-03",
+      "old": -39.0,
+      "old_d": "2026-11-24",
+      "chg": 5.5
+     },
+     {
+      "sheet": "Country_Southeast",
+      "cur": -31.0,
+      "cur_d": "2026-12-03",
+      "old": -35.0,
+      "old_d": "2026-11-24",
+      "chg": 4.0
+     },
+     {
       "sheet": "Country_Southwest",
-      "cur": -30.5,
-      "cur_d": "2026-11-24",
+      "cur": -35.5,
+      "cur_d": "2026-12-03",
       "old": -30.5,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-24",
+      "chg": -5.0
      }
     ]
    },
    "KS": {
-    "cur": -10.0,
-    "chg": 0.0,
+    "cur": -15.0,
+    "chg": -2.5,
     "sheets": [
      {
       "sheet": "Country_Central",
       "cur": -35.0,
-      "cur_d": "2026-11-25",
+      "cur_d": "2026-12-03",
       "old": -35.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-25",
       "chg": 0.0
      },
      {
       "sheet": "Country_Northwest",
-      "cur": -10.0,
-      "cur_d": "2026-11-25",
+      "cur": -15.5,
+      "cur_d": "2026-12-03",
       "old": -10.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": -5.5
      },
      {
       "sheet": "Country_South",
-      "cur": 15.0,
-      "cur_d": "2026-11-25",
+      "cur": 10.0,
+      "cur_d": "2026-12-03",
       "old": 15.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": -5.0
      },
      {
       "sheet": "Country_Southwest",
-      "cur": 17.5,
-      "cur_d": "2026-11-25",
-      "old": 12.5,
-      "old_d": "2026-11-20",
-      "chg": 5.0
+      "cur": 15.0,
+      "cur_d": "2026-12-03",
+      "old": 17.5,
+      "old_d": "2026-11-25",
+      "chg": -2.5
      },
      {
       "sheet": "Country_West",
-      "cur": -20.0,
-      "cur_d": "2026-11-25",
-      "old": -12.5,
-      "old_d": "2026-11-20",
-      "chg": -7.5
+      "cur": -15.0,
+      "cur_d": "2026-12-03",
+      "old": -20.0,
+      "old_d": "2026-11-25",
+      "chg": 5.0
      }
     ]
    },
    "KY": {
-    "cur": -4.0,
+    "cur": -7.5,
     "chg": 0.0,
     "sheets": [
      {
       "sheet": "Country_Bluegrass",
-      "cur": -40.0,
-      "cur_d": "2026-11-25",
-      "old": -35.0,
-      "old_d": "2026-11-20",
-      "chg": -5.0
+      "cur": -25.0,
+      "cur_d": "2026-12-03",
+      "old": -40.0,
+      "old_d": "2026-11-25",
+      "chg": 15.0
      },
      {
       "sheet": "Country_GreenRiver",
       "cur": 10.0,
-      "cur_d": "2026-11-25",
+      "cur_d": "2026-12-03",
       "old": 10.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-25",
       "chg": 0.0
      },
      {
       "sheet": "Country_Louisville",
       "cur": -21.0,
-      "cur_d": "2026-11-25",
+      "cur_d": "2026-12-02",
       "old": -21.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-25",
       "chg": 0.0
      },
      {
       "sheet": "Country_Pennyrile",
-      "cur": -4.0,
-      "cur_d": "2026-11-25",
-      "old": -4.5,
-      "old_d": "2026-11-20",
-      "chg": 0.5
+      "cur": -7.5,
+      "cur_d": "2026-12-03",
+      "old": -4.0,
+      "old_d": "2026-11-25",
+      "chg": -3.5
      },
      {
       "sheet": "Country_Purchase",
-      "cur": 20.0,
-      "cur_d": "2026-11-25",
+      "cur": 10.0,
+      "cur_d": "2026-12-03",
       "old": 20.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": -10.0
      }
     ]
    },
    "MN": {
     "cur": -51.5,
-    "chg": -7.5,
+    "chg": 0.0,
     "sheets": [
      {
       "sheet": "Country_South",
       "cur": -51.5,
-      "cur_d": "2026-11-25",
-      "old": -44.0,
-      "old_d": "2026-11-20",
-      "chg": -7.5
+      "cur_d": "2026-12-03",
+      "old": -51.5,
+      "old_d": "2026-11-25",
+      "chg": 0.0
      }
     ]
    },
    "MO": {
-    "cur": -30.0,
-    "chg": 0.0,
-    "sheets": [
-     {
-      "sheet": "Country_Central",
-      "cur": -30.0,
-      "cur_d": "2026-11-25",
-      "old": -22.5,
-      "old_d": "2026-11-20",
-      "chg": -7.5
-     },
-     {
-      "sheet": "Country_NorthCentral",
-      "cur": -30.0,
-      "cur_d": "2026-11-25",
-      "old": -30.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
-     },
-     {
-      "sheet": "Country_Northwest",
-      "cur": -32.5,
-      "cur_d": "2026-11-25",
-      "old": -27.5,
-      "old_d": "2026-11-20",
-      "chg": -5.0
-     },
-     {
-      "sheet": "Country_Southwest",
-      "cur": -10.0,
-      "cur_d": "2026-11-25",
-      "old": -10.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
-     },
-     {
-      "sheet": "Country_WestCentral",
-      "cur": -15.0,
-      "cur_d": "2026-11-25",
-      "old": -15.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
-     }
-    ]
-   },
-   "NE": {
     "cur": -27.5,
-    "chg": 0.0,
+    "chg": 2.5,
     "sheets": [
      {
       "sheet": "Country_Central",
       "cur": -27.5,
-      "cur_d": "2026-11-25",
-      "old": -25.0,
-      "old_d": "2026-11-20",
-      "chg": -2.5
+      "cur_d": "2026-12-03",
+      "old": -30.0,
+      "old_d": "2026-11-25",
+      "chg": 2.5
      },
      {
-      "sheet": "Country_East",
-      "cur": -33.5,
-      "cur_d": "2026-11-25",
-      "old": -36.5,
-      "old_d": "2026-11-20",
-      "chg": 3.0
-     },
-     {
-      "sheet": "Country_Northeast",
-      "cur": -41.5,
-      "cur_d": "2026-11-25",
-      "old": -36.5,
-      "old_d": "2026-11-20",
+      "sheet": "Country_NorthCentral",
+      "cur": -35.0,
+      "cur_d": "2026-12-03",
+      "old": -30.0,
+      "old_d": "2026-11-25",
       "chg": -5.0
      },
      {
       "sheet": "Country_Northwest",
-      "cur": 9.5,
-      "cur_d": "2026-11-25",
-      "old": 17.0,
-      "old_d": "2026-11-20",
+      "cur": -40.0,
+      "cur_d": "2026-12-03",
+      "old": -32.5,
+      "old_d": "2026-11-25",
       "chg": -7.5
      },
      {
+      "sheet": "Country_Southwest",
+      "cur": 0.0,
+      "cur_d": "2026-12-03",
+      "old": -10.0,
+      "old_d": "2026-11-25",
+      "chg": 10.0
+     },
+     {
+      "sheet": "Country_WestCentral",
+      "cur": -12.5,
+      "cur_d": "2026-12-03",
+      "old": -15.0,
+      "old_d": "2026-11-25",
+      "chg": 2.5
+     }
+    ]
+   },
+   "NE": {
+    "cur": -33.5,
+    "chg": -10.5,
+    "sheets": [
+     {
+      "sheet": "Country_Central",
+      "cur": -33.5,
+      "cur_d": "2026-12-03",
+      "old": -27.5,
+      "old_d": "2026-11-25",
+      "chg": -6.0
+     },
+     {
+      "sheet": "Country_East",
+      "cur": -46.0,
+      "cur_d": "2026-12-03",
+      "old": -33.5,
+      "old_d": "2026-11-25",
+      "chg": -12.5
+     },
+     {
+      "sheet": "Country_Northeast",
+      "cur": -39.0,
+      "cur_d": "2026-12-03",
+      "old": -41.5,
+      "old_d": "2026-11-25",
+      "chg": 2.5
+     },
+     {
+      "sheet": "Country_Northwest",
+      "cur": 3.5,
+      "cur_d": "2026-12-03",
+      "old": 9.5,
+      "old_d": "2026-11-25",
+      "chg": -6.0
+     },
+     {
       "sheet": "Country_South",
-      "cur": -17.5,
-      "cur_d": "2026-11-25",
+      "cur": -32.5,
+      "cur_d": "2026-12-03",
       "old": -17.5,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": -15.0
      },
      {
       "sheet": "Country_Southeast",
-      "cur": -31.5,
-      "cur_d": "2026-11-25",
+      "cur": -42.0,
+      "cur_d": "2026-12-03",
       "old": -31.5,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": -10.5
      },
      {
       "sheet": "Country_Southwest",
-      "cur": -1.0,
-      "cur_d": "2026-11-25",
+      "cur": -15.0,
+      "cur_d": "2026-12-03",
       "old": -1.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": -14.0
      }
     ]
    },
    "NC": {
-    "cur": 45.0,
+    "cur": 40.0,
     "chg": 0.0,
     "sheets": [
      {
       "sheet": "Country_Autryville",
       "cur": 50.0,
-      "cur_d": "2026-11-25",
-      "old": 60.0,
-      "old_d": "2026-11-20",
-      "chg": -10.0
-     },
-     {
-      "sheet": "Country_Calypso",
-      "cur": 45.0,
-      "cur_d": "2026-11-25",
-      "old": 45.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
-     },
-     {
-      "sheet": "Country_Clinton",
-      "cur": 45.0,
-      "cur_d": "2026-11-25",
-      "old": 45.0,
-      "old_d": "2026-11-20",
+      "cur_d": "2026-12-03",
+      "old": 50.0,
+      "old_d": "2026-11-25",
       "chg": 0.0
      },
      {
       "sheet": "Country_ElizabethCity",
-      "cur": 10.0,
-      "cur_d": "2026-11-25",
+      "cur": 15.0,
+      "cur_d": "2026-12-03",
       "old": 10.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
-     },
-     {
-      "sheet": "Country_FourOaks",
-      "cur": 45.0,
-      "cur_d": "2026-11-25",
-      "old": 45.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
-     },
-     {
-      "sheet": "Country_Hobbsville",
-      "cur": -10.0,
-      "cur_d": "2026-11-25",
-      "old": -10.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
-     },
-     {
-      "sheet": "Country_LaGrange",
-      "cur": 45.0,
-      "cur_d": "2026-11-25",
-      "old": 45.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": 5.0
      },
      {
       "sheet": "Country_Shelby",
       "cur": 30.0,
-      "cur_d": "2026-11-25",
+      "cur_d": "2026-12-03",
       "old": 30.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
-     },
-     {
-      "sheet": "Country_Walstonburg",
-      "cur": 45.0,
-      "cur_d": "2026-11-25",
-      "old": 45.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-25",
       "chg": 0.0
      },
      {
       "sheet": "Country_Warsaw",
       "cur": 85.0,
-      "cur_d": "2026-11-25",
+      "cur_d": "2026-12-03",
       "old": 85.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-25",
       "chg": 0.0
      }
     ]
    },
    "ND": {
-    "cur": -82.5,
-    "chg": 0.0,
+    "cur": -75.0,
+    "chg": 10.0,
     "sheets": [
      {
       "sheet": "Country_Central",
-      "cur": -80.0,
-      "cur_d": "2026-11-25",
-      "old": -77.5,
-      "old_d": "2026-11-20",
-      "chg": -2.5
+      "cur": -70.0,
+      "cur_d": "2026-12-03",
+      "old": -80.0,
+      "old_d": "2026-11-25",
+      "chg": 10.0
      },
      {
       "sheet": "Country_EastCentral",
-      "cur": -77.5,
-      "cur_d": "2026-11-25",
+      "cur": -67.5,
+      "cur_d": "2026-12-03",
       "old": -77.5,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": 10.0
      },
      {
       "sheet": "Country_NorthCentral",
-      "cur": -82.5,
-      "cur_d": "2026-11-25",
-      "old": -87.5,
-      "old_d": "2026-11-20",
-      "chg": 5.0
+      "cur": -75.0,
+      "cur_d": "2026-12-03",
+      "old": -82.5,
+      "old_d": "2026-11-25",
+      "chg": 7.5
      },
      {
       "sheet": "Country_Northeast",
-      "cur": -100.0,
-      "cur_d": "2026-11-25",
-      "old": -95.0,
-      "old_d": "2026-11-20",
-      "chg": -5.0
+      "cur": -90.0,
+      "cur_d": "2026-12-03",
+      "old": -100.0,
+      "old_d": "2026-11-25",
+      "chg": 10.0
      },
      {
       "sheet": "Country_Northwest",
-      "cur": -90.0,
-      "cur_d": "2026-11-25",
+      "cur": -80.0,
+      "cur_d": "2026-12-03",
       "old": -90.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": 10.0
      }
     ]
    },
    "OK": {
-    "cur": -30.0,
-    "chg": 0.0,
+    "cur": -40.0,
+    "chg": -10.0,
     "sheets": [
      {
       "sheet": "Country_Hooker",
-      "cur": 45.0,
-      "cur_d": "2026-11-25",
+      "cur": 40.0,
+      "cur_d": "2026-12-03",
       "old": 45.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": -5.0
      },
      {
       "sheet": "Country_Manchester",
-      "cur": -35.0,
-      "cur_d": "2026-11-25",
+      "cur": -45.0,
+      "cur_d": "2026-12-03",
       "old": -35.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": -10.0
      },
      {
       "sheet": "Country_Medford",
-      "cur": -35.0,
-      "cur_d": "2026-11-25",
+      "cur": -45.0,
+      "cur_d": "2026-12-03",
       "old": -35.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": -10.0
      },
      {
       "sheet": "Country_PoncaCity",
-      "cur": -30.0,
-      "cur_d": "2026-11-25",
+      "cur": -40.0,
+      "cur_d": "2026-12-03",
       "old": -30.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": -10.0
      },
      {
       "sheet": "Country_Weatherford",
-      "cur": 20.0,
-      "cur_d": "2026-11-25",
+      "cur": 10.0,
+      "cur_d": "2026-12-03",
       "old": 20.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": -10.0
      }
     ]
    },
    "SD": {
-    "cur": -85.0,
-    "chg": -5.0,
+    "cur": -78.5,
+    "chg": 5.0,
     "sheets": [
      {
       "sheet": "Country_Central",
-      "cur": -87.5,
-      "cur_d": "2026-11-25",
+      "cur": -82.5,
+      "cur_d": "2026-12-03",
       "old": -87.5,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": 5.0
      },
      {
       "sheet": "Country_EastCentral",
-      "cur": -73.0,
-      "cur_d": "2026-11-25",
-      "old": -67.5,
-      "old_d": "2026-11-20",
-      "chg": -5.5
+      "cur": -72.5,
+      "cur_d": "2026-12-03",
+      "old": -73.0,
+      "old_d": "2026-11-25",
+      "chg": 0.5
      },
      {
       "sheet": "Country_NorthCentral",
-      "cur": -85.0,
-      "cur_d": "2026-11-25",
+      "cur": -80.0,
+      "cur_d": "2026-12-03",
       "old": -85.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": 5.0
      },
      {
       "sheet": "Country_Northeast",
-      "cur": -87.5,
-      "cur_d": "2026-11-25",
-      "old": -82.5,
-      "old_d": "2026-11-20",
-      "chg": -5.0
+      "cur": -78.5,
+      "cur_d": "2026-12-03",
+      "old": -87.5,
+      "old_d": "2026-11-25",
+      "chg": 9.0
      },
      {
       "sheet": "Country_Southeast",
-      "cur": -48.0,
-      "cur_d": "2026-11-25",
-      "old": -42.5,
-      "old_d": "2026-11-20",
-      "chg": -5.5
+      "cur": -52.5,
+      "cur_d": "2026-12-03",
+      "old": -48.0,
+      "old_d": "2026-11-25",
+      "chg": -4.5
      }
     ]
    },
    "TN": {
-    "cur": -5.0,
-    "chg": 0.0,
+    "cur": -10.0,
+    "chg": -2.5,
     "sheets": [
      {
       "sheet": "Country_NorthCentral",
-      "cur": -20.0,
-      "cur_d": "2026-11-25",
+      "cur": -22.5,
+      "cur_d": "2026-12-03",
       "old": -20.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": -2.5
      },
      {
       "sheet": "Country_Northwest",
-      "cur": -10.0,
-      "cur_d": "2026-11-25",
-      "old": -15.0,
-      "old_d": "2026-11-20",
-      "chg": 5.0
+      "cur": -15.0,
+      "cur_d": "2026-12-03",
+      "old": -10.0,
+      "old_d": "2026-11-25",
+      "chg": -5.0
      },
      {
       "sheet": "Country_SouthCentral",
-      "cur": 30.0,
-      "cur_d": "2026-11-25",
-      "old": 20.0,
-      "old_d": "2026-11-20",
+      "cur": 40.0,
+      "cur_d": "2026-12-03",
+      "old": 30.0,
+      "old_d": "2026-11-25",
       "chg": 10.0
      },
      {
       "sheet": "Country_West",
-      "cur": 25.0,
-      "cur_d": "2026-11-25",
+      "cur": 35.0,
+      "cur_d": "2026-12-03",
       "old": 25.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": 10.0
      },
      {
       "sheet": "Country_WestCentral",
-      "cur": -5.0,
-      "cur_d": "2026-11-25",
-      "old": 10.0,
-      "old_d": "2026-11-20",
-      "chg": -15.0
+      "cur": -10.0,
+      "cur_d": "2026-12-03",
+      "old": -5.0,
+      "old_d": "2026-11-25",
+      "chg": -5.0
      }
     ]
    },
    "VA": {
-    "cur": 20.0,
+    "cur": 11.5,
     "chg": 0.0,
     "sheets": [
      {
       "sheet": "Country_HarrisonburgArea",
-      "cur": 80.0,
-      "cur_d": "2026-11-24",
+      "cur": 75.0,
+      "cur_d": "2026-12-03",
       "old": 80.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-24",
+      "chg": -5.0
      },
      {
       "sheet": "Country_MiddlePeninsulaArea",
-      "cur": -40.0,
-      "cur_d": "2026-11-24",
+      "cur": -30.0,
+      "cur_d": "2026-12-03",
       "old": -40.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-24",
+      "chg": 10.0
      },
      {
       "sheet": "Country_NorfolkProducerArea",
       "cur": 20.0,
-      "cur_d": "2026-11-24",
+      "cur_d": "2026-12-03",
       "old": 20.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-24",
       "chg": 0.0
      },
      {
       "sheet": "Country_PetersburgArea",
       "cur": 0.0,
-      "cur_d": "2026-11-24",
+      "cur_d": "2026-12-03",
       "old": 0.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-24",
       "chg": 0.0
      },
      {
       "sheet": "Country_VAEasternShoreArea",
-      "cur": 20.0,
-      "cur_d": "2026-11-24",
+      "cur": 3.0,
+      "cur_d": "2026-12-03",
       "old": 20.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-24",
+      "chg": -17.0
      },
      {
       "sheet": "Country_WakefieldArea",
       "cur": 32.5,
-      "cur_d": "2026-11-24",
+      "cur_d": "2026-12-03",
       "old": 32.5,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-24",
       "chg": 0.0
      }
     ]
    },
    "WY": {
-    "cur": 27.5,
-    "chg": 0.0,
+    "cur": 12.5,
+    "chg": -15.0,
     "sheets": [
      {
       "sheet": "Country_Southeast",
-      "cur": 27.5,
-      "cur_d": "2026-11-25",
+      "cur": 12.5,
+      "cur_d": "2026-12-03",
       "old": 27.5,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": -15.0
      }
     ]
    }
   },
   "barge": {
    "IL": {
-    "cur": -3.5,
-    "chg": -6.0,
+    "cur": -8.5,
+    "chg": -7.0,
     "sheets": [
      {
       "sheet": "Barge_MississippiRiver",
-      "cur": 23.0,
-      "cur_d": "2026-11-27",
-      "old": 30.0,
-      "old_d": "2026-11-20",
-      "chg": -7.0
+      "cur": 14.0,
+      "cur_d": "2026-12-03",
+      "old": 23.0,
+      "old_d": "2026-11-27",
+      "chg": -9.0
      },
      {
       "sheet": "Barge_NorthIllinoisRiver",
-      "cur": -10.0,
-      "cur_d": "2026-11-27",
-      "old": -9.5,
-      "old_d": "2026-11-20",
-      "chg": -0.5
+      "cur": -17.0,
+      "cur_d": "2026-12-03",
+      "old": -10.0,
+      "old_d": "2026-11-27",
+      "chg": -7.0
      },
      {
       "sheet": "Barge_SouthIllinoisRiver",
-      "cur": -3.5,
-      "cur_d": "2026-11-27",
-      "old": 2.5,
-      "old_d": "2026-11-20",
-      "chg": -6.0
+      "cur": -8.5,
+      "cur_d": "2026-12-03",
+      "old": -3.5,
+      "old_d": "2026-11-27",
+      "chg": -5.0
      }
     ]
    },
    "KY": {
-    "cur": 6.0,
-    "chg": 0.5,
+    "cur": 0.5,
+    "chg": -2.5,
     "sheets": [
      {
       "sheet": "Barge_OhioRiverLowerKY",
-      "cur": 6.0,
-      "cur_d": "2026-11-25",
-      "old": 4.5,
-      "old_d": "2026-11-20",
-      "chg": 1.5
+      "cur": 0.5,
+      "cur_d": "2026-12-03",
+      "old": 6.0,
+      "old_d": "2026-11-25",
+      "chg": -5.5
      },
      {
       "sheet": "Barge_OhioRiverUpperKY",
-      "cur": -7.0,
-      "cur_d": "2026-11-25",
-      "old": -7.5,
-      "old_d": "2026-11-20",
-      "chg": 0.5
+      "cur": -9.5,
+      "cur_d": "2026-12-03",
+      "old": -7.0,
+      "old_d": "2026-11-25",
+      "chg": -2.5
      },
      {
       "sheet": "Barge_Purchase",
-      "cur": 12.5,
-      "cur_d": "2026-11-25",
-      "old": 14.0,
-      "old_d": "2026-11-20",
-      "chg": -1.5
+      "cur": 14.0,
+      "cur_d": "2026-12-03",
+      "old": 12.5,
+      "old_d": "2026-11-25",
+      "chg": 1.5
      }
     ]
    },
    "MN": {
-    "cur": -30.0,
-    "chg": -0.5,
+    "cur": -40.0,
+    "chg": -6.5,
     "sheets": [
      {
       "sheet": "Barge_NorthIowaMSRiver",
-      "cur": -30.0,
-      "cur_d": "2026-11-25",
-      "old": -23.5,
-      "old_d": "2026-11-20",
-      "chg": -6.5
+      "cur": -40.0,
+      "cur_d": "2026-12-03",
+      "old": -30.0,
+      "old_d": "2026-11-25",
+      "chg": -10.0
      },
      {
       "sheet": "Barge_SouthIowaMSRiver",
-      "cur": -19.0,
-      "cur_d": "2026-11-25",
-      "old": -18.5,
-      "old_d": "2026-11-20",
-      "chg": -0.5
+      "cur": -25.5,
+      "cur_d": "2026-12-03",
+      "old": -19.0,
+      "old_d": "2026-11-25",
+      "chg": -6.5
      },
      {
       "sheet": "Barge_SouthMinnesotaMSRiver",
-      "cur": -49.5,
-      "cur_d": "2026-11-25",
+      "cur": -46.0,
+      "cur_d": "2026-12-03",
       "old": -49.5,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": 3.5
      }
     ]
    },
    "MO": {
-    "cur": 4.75,
-    "chg": 1.5,
+    "cur": -6.0,
+    "chg": -10.75,
     "sheets": [
      {
       "sheet": "Barge_NortheastMissouriMSRiver",
-      "cur": -13.5,
-      "cur_d": "2026-11-25",
-      "old": -17.0,
-      "old_d": "2026-11-20",
-      "chg": 3.5
+      "cur": -26.5,
+      "cur_d": "2026-12-03",
+      "old": -13.5,
+      "old_d": "2026-11-25",
+      "chg": -13.0
      },
      {
       "sheet": "Barge_SoutheastMissouriMSRiver",
-      "cur": 23.0,
-      "cur_d": "2026-11-25",
-      "old": 23.5,
-      "old_d": "2026-11-20",
-      "chg": -0.5
+      "cur": 14.5,
+      "cur_d": "2026-12-03",
+      "old": 23.0,
+      "old_d": "2026-11-25",
+      "chg": -8.5
      }
     ]
    },
    "TN": {
-    "cur": 27.5,
-    "chg": -4.5,
+    "cur": 27.0,
+    "chg": -0.5,
     "sheets": [
      {
       "sheet": "Barge_MississippiRiver",
-      "cur": 27.5,
-      "cur_d": "2026-11-25",
-      "old": 32.0,
-      "old_d": "2026-11-20",
-      "chg": -4.5
+      "cur": 27.0,
+      "cur_d": "2026-12-03",
+      "old": 27.5,
+      "old_d": "2026-11-25",
+      "chg": -0.5
      }
     ]
    }
   },
   "export": {
    "LA": {
-    "cur": 84.0,
-    "chg": -8.5,
+    "cur": 95.5,
+    "chg": 11.5,
     "sheets": [
      {
       "sheet": "Corn_GulfCoastPortsLA",
-      "cur": 84.0,
-      "cur_d": "2026-11-25",
-      "old": 92.5,
-      "old_d": "2026-11-20",
-      "chg": -8.5
+      "cur": 95.5,
+      "cur_d": "2026-12-03",
+      "old": 84.0,
+      "old_d": "2026-11-25",
+      "chg": 11.5
      }
     ]
    }
   },
   "mills": {
    "IL": {
-    "cur": 11.75,
-    "chg": 0.0,
+    "cur": 4.5,
+    "chg": -7.25,
     "sheets": [
      {
       "sheet": "MillsProc_Central",
-      "cur": 3.5,
-      "cur_d": "2026-11-27",
-      "old": 6.0,
-      "old_d": "2026-11-20",
-      "chg": -2.5
+      "cur": -3.5,
+      "cur_d": "2026-12-03",
+      "old": 3.5,
+      "old_d": "2026-11-27",
+      "chg": -7.0
      },
      {
       "sheet": "MillsProc_Chicago",
-      "cur": 20.0,
-      "cur_d": "2026-11-27",
-      "old": 17.5,
-      "old_d": "2026-11-20",
-      "chg": 2.5
+      "cur": 12.5,
+      "cur_d": "2026-12-03",
+      "old": 20.0,
+      "old_d": "2026-11-27",
+      "chg": -7.5
      }
     ]
    },
    "NC": {
-    "cur": 32.5,
+    "cur": 40.0,
     "chg": 0.0,
     "sheets": [
      {
-      "sheet": "MillsProc_Bladenboro",
-      "cur": 1.0,
-      "cur_d": "2026-11-25",
-      "old": 1.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
-     },
-     {
       "sheet": "MillsProc_Cofield",
-      "cur": 25.0,
-      "cur_d": "2026-11-25",
+      "cur": 15.0,
+      "cur_d": "2026-12-03",
       "old": 25.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
-     },
-     {
-      "sheet": "MillsProc_Creswell",
-      "cur": 55.0,
-      "cur_d": "2026-11-25",
-      "old": 55.0,
-      "old_d": "2026-11-20",
-      "chg": 0.0
-     },
-     {
-      "sheet": "MillsProc_Laurinburg",
-      "cur": 1.05,
-      "cur_d": "2026-11-25",
-      "old": 1.05,
-      "old_d": "2026-11-20",
-      "chg": 0.0
+      "old_d": "2026-11-25",
+      "chg": -10.0
      },
      {
       "sheet": "MillsProc_Nashville",
       "cur": 90.0,
-      "cur_d": "2026-11-25",
+      "cur_d": "2026-12-03",
       "old": 90.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-25",
       "chg": 0.0
      },
      {
       "sheet": "MillsProc_Pantego",
       "cur": 40.0,
-      "cur_d": "2026-11-25",
+      "cur_d": "2026-12-03",
       "old": 40.0,
-      "old_d": "2026-11-20",
+      "old_d": "2026-11-25",
       "chg": 0.0
      }
     ]
