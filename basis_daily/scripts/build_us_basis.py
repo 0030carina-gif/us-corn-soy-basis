@@ -12,10 +12,16 @@ from collections import defaultdict
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent
+# This script lives in basis_daily/scripts/; outputs belong in basis_daily/
+# (basis_latest.csv next to index.html), not in scripts/. The simple
+# overview page it renders must not overwrite the daily-view index.html
+# built by build_basis_daily_view.py, so it is written as overview.html.
+ROOT = Path(__file__).resolve().parent.parent
+REPO_ROOT = ROOT.parent
 CACHE = ROOT / "_cache"
-DATA = ROOT / "data"
+DATA = ROOT
 CHARTS = ROOT / "charts"
+OVERVIEW_HTML = ROOT / "overview.html"
 UA = "Mozilla/5.0 us-basis/1.0 (public AMS PDF reader; contact via GitHub)"
 
 # Report catalog: slug -> (state_code, default_region_label, notes)
@@ -398,6 +404,16 @@ def parse_pdf_text(text: str, state: str, report_id: str) -> list[dict]:
             # market whose Ohio River / Pennyrile bids were contaminating Yellow sheets
             # (e.g. IN barge 45 white vs -24 yellow → fake median/last-write swings).
             if kind == "corn" and re.search(r"white\s+corn", label):
+                commodity = None
+                pending_loc = []
+                i += 1
+                continue
+            # Feed-grade soybeans (Minneapolis Mills & Processors) are not
+            # tracked in the daily workbooks; including them merged the
+            # press bid into the Terminals sheet and corrupted its Current
+            # value. Feed-grade corn (Portland PNW MillsProc) IS tracked,
+            # so only the soybean quote is skipped.
+            if kind == "soybeans" and "feed grade" in stripped.lower():
                 commodity = None
                 pending_loc = []
                 i += 1
@@ -791,9 +807,9 @@ def export_map_image(summary: dict) -> Path:
         except OSError:
             pass
 
-    index_path = ROOT / "index.html"
+    index_path = OVERVIEW_HTML
     if not index_path.exists():
-        print("WARN: index.html missing — cannot screenshot homepage")
+        print("WARN: overview.html missing — cannot screenshot homepage")
         return CHARTS / "basis_map.png"
 
     homepage_png = CHARTS / "homepage.png"
@@ -981,8 +997,8 @@ a {{ color:var(--accent); }}
     数据来源 USDA AMS Livestock, Poultry &amp; Grain Market News 公开 PDF
     （IL 3192 / IA 2850 / IA-MN barge 3043 / Gulf 3147 / NE 3225 / IN 3463 / OH 2851 / MO 2932 / MN 3049 / Minneapolis 3046 / KS 2886 / KY 2892 / ND 3878 / SD 3186 / AR 2960）。
     仅爬取公开页面，无需登录。脚本 <code>build_us_basis.py</code> ·
-    <a href="data/basis_latest.csv">basis_latest.csv</a> ·
-    <a href="data/summary_latest.json">summary_latest.json</a>
+    <a href="basis_latest.csv">basis_latest.csv</a> ·
+    <a href="summary_latest.json">summary_latest.json</a>
   </footer>
 </div>
 <script>
@@ -1042,6 +1058,10 @@ def main(force: bool = False) -> int:
     latest_rows = [r for r in current if r["report_date"] == latest_date]
 
     write_csv(DATA / "basis_latest.csv", latest_rows)
+    # Keep the duplicate snapshot under 玉米大豆历史数据/ in sync.
+    _dup_csv = REPO_ROOT / "玉米大豆历史数据" / "basis_latest.csv"
+    if _dup_csv.parent.exists():
+        write_csv(_dup_csv, latest_rows)
     history = merge_history(rows)  # all deliveries into history
     write_csv(DATA / "basis_history.csv", history)
 
@@ -1050,7 +1070,7 @@ def main(force: bool = False) -> int:
         json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8"
     )
     html = generate_html(summary)
-    (ROOT / "index.html").write_text(html, encoding="utf-8")
+    OVERVIEW_HTML.write_text(html, encoding="utf-8")
     export_map_image(summary)
 
     print(f"Latest report_date: {latest_date}")
@@ -1058,7 +1078,7 @@ def main(force: bool = False) -> int:
     print("Counts commodity×channel:")
     for k, v in sorted(summary["counts"].items()):
         print(f"  {k}: {v}")
-    print(f"Wrote {DATA/'basis_latest.csv'}, history ({len(history)} rows), summary, index.html")
+    print(f"Wrote {DATA/'basis_latest.csv'}, history ({len(history)} rows), summary, overview.html")
     return 0
 
 

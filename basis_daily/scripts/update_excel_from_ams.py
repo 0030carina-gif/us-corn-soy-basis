@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import csv
+import os
 import re
 import shutil
 from collections import defaultdict
@@ -12,11 +13,24 @@ from pathlib import Path
 
 import openpyxl
 
-# Paths — override via env or defaults for laptop
-ROOT = Path(r"D:\grok知识库\excel_s\玉米大豆历史数据")
-CSV_PATH = Path(r"C:\Users\98728\basis_daily_sync\basis_latest.csv")
-BACKUP_DIR = Path(r"C:\Users\98728\basis_daily_sync\xlsx_backup")
-LOG_PATH = Path(r"C:\Users\98728\basis_daily_sync\update_log.txt")
+# Paths — env override, then the author's Windows laptop layout if it
+# exists, otherwise repo-relative (this file is committed in several
+# places; walk up until the 玉米大豆历史数据 folder is found).
+def _repo_root() -> Path:
+    here = Path(__file__).resolve()
+    for parent in here.parents:
+        if (parent / "玉米大豆历史数据").is_dir() and (parent / "basis_daily").is_dir():
+            return parent
+    return here.parent
+
+
+_REPO = _repo_root()
+_WIN_ROOT = Path(r"D:\grok知识库\excel_s\玉米大豆历史数据")
+_WIN_SYNC = Path(r"C:\Users\98728\basis_daily_sync")
+ROOT = Path(os.environ.get("BASIS_EXCEL_ROOT") or (_WIN_ROOT if _WIN_ROOT.exists() else _REPO / "玉米大豆历史数据"))
+CSV_PATH = Path(os.environ.get("BASIS_CSV_PATH") or (_WIN_SYNC / "basis_latest.csv" if _WIN_SYNC.exists() else _REPO / "basis_daily" / "basis_latest.csv"))
+BACKUP_DIR = Path(os.environ.get("BASIS_BACKUP_DIR") or (_WIN_SYNC / "xlsx_backup" if _WIN_SYNC.exists() else _REPO.parent / "xlsx_backup"))
+LOG_PATH = Path(os.environ.get("BASIS_LOG_PATH") or (_WIN_SYNC / "update_log.txt" if _WIN_SYNC.exists() else _REPO / "update_log.txt"))
 
 STATE_NAME = {
     "AR": "Arkansas", "CA": "California", "CO": "Colorado", "IL": "Illinois",
@@ -259,11 +273,13 @@ def score_sheet(sheet_name: str, location: str, channel: str, last: date | None,
     # slight preference for longer sheet names (canonical long form)
     score += min(len(sheet_name), 40) * 0.05
 
-    # Minneapolis AMS 3046 / Terminal Elevators → prefer Terminals sheet over MillsProc
-    loc_l = (location or "").strip().lower()
+    # Minneapolis AMS 3046 Terminal Elevators → prefer Terminals sheet over
+    # MillsProc. Key this on the channel only: a Mills & Processors row whose
+    # location is Minneapolis must not be pulled into Terminals (that merge
+    # corrupted the 2026-12-11 Terminals Current value).
     ch_l = (channel or "").strip().lower()
     sn_l = sheet_name.lower()
-    if "minneapolis" in loc_l or "terminal elevator" in ch_l:
+    if "terminal elevator" in ch_l:
         if sn_l in ("terminals", "terminalelevators") or pre in ("terminals", "terminalelevators"):
             score += 50
         elif "mills" in sn_l or pre.startswith("mills"):
@@ -397,10 +413,7 @@ def main() -> None:
     active_cutoff = date(2026, 9, 1)
 
     for wb_path, items in sorted(by_wb.items(), key=lambda x: str(x[0])):
-        # backup once
-        bak = BACKUP_DIR / f"{wb_path.parent.name}__{wb_path.name}"
-        if not bak.exists():
-            shutil.copy2(wb_path, bak)
+        wb_changed = False
 
         wb = openpyxl.load_workbook(wb_path)
         sheet_names = [s for s in wb.sheetnames if s != "Index"]
@@ -465,6 +478,8 @@ def main() -> None:
                 for v in vals:
                     L(f"    src: {v[2]}")
             action = append_or_update(wb[best], target, mid, change_mid)
+            if action != "skip":
+                wb_changed = True
             stats[action] += 1
             stats["sheets_touched"] += 1 if action != "skip" else 0
             if action != "skip":
@@ -473,9 +488,16 @@ def main() -> None:
                     f"{action}: {wb_path.name} :: {best} <- {target} mid={mid} change={change_mid}"
                 )
 
-        wb.save(wb_path)
+        if wb_changed:
+            BACKUP_DIR.mkdir(parents=True, exist_ok=True)
+            bak = BACKUP_DIR / f"{wb_path.parent.name}__{wb_path.name}"
+            if not bak.exists():
+                shutil.copy2(wb_path, bak)
+            wb.save(wb_path)
+            L(f"saved {wb_path}")
+        else:
+            L(f"unchanged {wb_path}")
         wb.close()
-        L(f"saved {wb_path}")
 
     L("--- summary ---")
     for k, v in sorted(stats.items()):

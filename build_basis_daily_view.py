@@ -13,8 +13,13 @@ from pathlib import Path
 
 import openpyxl
 
-ROOT = Path(r"D:\grok知识库")
-sys.path.insert(0, str(ROOT / "excel_s"))
+ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT))
+# Fall back to the author's local excel_s folder if the committed
+# chart_watermark.py is ever removed from the repo root.
+_LOCAL_EXCEL_S = Path(r"D:\grok知识库") / "excel_s"
+if _LOCAL_EXCEL_S.exists():
+    sys.path.append(str(_LOCAL_EXCEL_S))
 from chart_watermark import (  # noqa: E402
     html_watermark_css,
     html_watermark_div,
@@ -457,7 +462,7 @@ def render_md(soy, corn, asof: str) -> str:
         "",
         "## 读过的文件",
         "",
-        "目录：`excel_s/玉米大豆历史数据/玉米大豆历史数据/`",
+        "目录：`玉米大豆历史数据/`（大豆基差 / 玉米基差各州工作簿）",
         "",
         "价格工作簿在同目录的 `大豆价格/`、`玉米价格历史数据/`，本页没有使用。",
         "",
@@ -486,7 +491,7 @@ def render_md(soy, corn, asof: str) -> str:
         "- 季节性里，IA、NE 没有驳船序列。",
         "- 季节性里，IA、IL、MN、IN、NE 没有本州港口序列。港口图单独用路易斯安那海湾；大豆另附南卡东岸。玉米东岸与太平洋岸标数据缺失。",
         "",
-        "输出：`excel_s/玉米大豆历史数据/basis_daily/index.html`。只在本地，未推送。",
+        "输出：`basis_daily/index.html`（总览 + 大豆/玉米季节性，含 Mills & Processors）。",
         "",
     ])
     return "\n".join(lines)

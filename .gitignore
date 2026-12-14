@@ -3,3 +3,7 @@ __pycache__/
 ~$*
 *.tmp
 _chk.js
+basis_daily/_cache/
+basis_daily/charts/
+basis_daily/basis_history.csv
+basis_daily/overview.html
