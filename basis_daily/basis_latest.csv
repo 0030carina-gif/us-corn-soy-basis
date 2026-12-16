@@ -1,248 +1,265 @@
 report_date,report_id,state,location,commodity,channel,basis_low,basis_high,basis_mid,basis_change_low,basis_change_high,basis_change_mid,basis_change_raw,basis_unit,futures_month,price_avg,delivery
-2026-12-14,3192,IL,North Central,Corn,Country Elevators,-35.0,-13.0,-24.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.1875,Current
-2026-12-14,3192,IL,Southwest,Corn,Country Elevators,-40.0,-10.0,-25.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.2175,Current
-2026-12-14,3192,IL,South Central,Corn,Country Elevators,-32.0,-14.0,-23.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.2313,Current
-2026-12-14,3192,IL,North,Corn,Country Elevators,-43.0,-15.0,-29.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.1571,Current
-2026-12-14,3192,IL,West,Corn,Country Elevators,-47.0,-23.0,-35.0,-3.0,0.0,-1.5,DN 3.00-UNCH,cents/bu,H,4.124,Current
-2026-12-14,3192,IL,Wabash,Corn,Country Elevators,-15.0,-13.0,-14.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.305,Current
-2026-12-14,3192,IL,Little Egypt,Corn,Country Elevators,-40.0,17.0,-11.5,-3.0,0.0,-1.5,UNCH-DN 3.00,cents/bu,H,4.2725,Current
-2026-12-14,3192,IL,Central,Corn,Mills & Processors,-18.0,8.0,-5.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.4233,Current
-2026-12-14,3192,IL,Chicago,Corn,Mills & Processors,5.0,20.0,12.5,0.0,0.0,0.0,UNCH,cents/bu,H,4.575,Current
-2026-12-14,3192,IL,Mississippi River,Corn,Barge,19.0,19.0,19.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.64,Current
-2026-12-14,3192,IL,North Illinois River,Corn,Barge,-30.0,-17.0,-23.5,-6.0,0.0,-3.0,DN 6.00-UNCH,cents/bu,H,4.2483,Current
-2026-12-14,3192,IL,South Illinois River,Corn,Barge,-9.0,-7.0,-8.0,-3.0,0.0,-1.5,UNCH-DN 3.00,cents/bu,H,4.3733,Current
-2026-12-14,3192,IL,North Central,Soybeans,Country Elevators,-40.0,-13.0,-26.5,0.0,0.0,0.0,UNCH,cents/bu,F,12.3213,Current
-2026-12-14,3192,IL,Southwest,Soybeans,Country Elevators,-15.0,17.0,1.0,-2.0,2.0,0.0,DN 2.00-UP 2.00,cents/bu,F,12.5386,Current
-2026-12-14,3192,IL,South Central,Soybeans,Country Elevators,-27.0,-11.0,-19.0,0.0,2.0,1.0,UP 2.00-UNCH,cents/bu,F,12.3686,Current
-2026-12-14,3192,IL,North,Soybeans,Country Elevators,-57.0,-26.0,-41.5,-2.0,0.0,-1.0,UNCH-DN 2.00,cents/bu,F,12.15,Current
-2026-12-14,3192,IL,West,Soybeans,Country Elevators,-51.0,-15.0,-33.0,-1.0,3.0,1.0,UP 3.00-DN 1.00,cents/bu,F,12.24,Current
-2026-12-14,3192,IL,Wabash,Soybeans,Country Elevators,-20.0,-15.0,-17.5,0.0,0.0,0.0,UNCH,cents/bu,F,12.3633,Current
-2026-12-14,3192,IL,Little Egypt,Soybeans,Country Elevators,-15.0,47.0,16.0,-3.0,0.0,-1.5,DN 3.00-UNCH,cents/bu,F,12.6375,Current
-2026-12-14,3192,IL,Chicago,Soybeans,Terminal Elevators,-5.0,30.0,12.5,0.0,0.0,0.0,UNCH,cents/bu,F,12.665,Current
-2026-12-14,3192,IL,Central,Soybeans,Mills & Processors,6.0,20.0,13.0,0.0,5.0,2.5,UNCH-UP 5.00,cents/bu,F,12.652,Current
-2026-12-14,3192,IL,Mississippi River,Soybeans,Barge,47.0,47.0,47.0,1.0,1.0,1.0,UP 1.00,cents/bu,F,13.01,Current
-2026-12-14,3192,IL,North Illinois River,Soybeans,Barge,-1.0,10.0,4.5,-5.0,0.0,-2.5,DN 5.00-UNCH,cents/bu,F,12.5833,Current
-2026-12-14,3192,IL,South Illinois River,Soybeans,Barge,13.0,13.0,13.0,-1.0,1.0,0.0,UP 1.00-DN 1.00,cents/bu,F,12.67,Current
-2026-12-14,3043,IA-MN,North Iowa MS,Corn,Barge,-56.0,-25.0,-40.5,-1.0,0.0,-0.5,UNCH-DN 1.00,cents/bu,H,4.06,Current
-2026-12-14,3043,IA-MN,River South Iowa MS,Corn,Barge,-25.0,-25.0,-25.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.2,Current
-2026-12-14,3043,IA-MN,North Iowa MS,Soybeans,Barge,-70.0,-32.0,-51.0,-12.0,0.0,-6.0,UNCH-DN 12.00,cents/bu,F,12.08,Current
-2026-12-14,3043,IA-MN,River South Iowa MS,Soybeans,Barge,-28.0,-28.0,-28.0,-6.0,-6.0,-6.0,DN 6.00,cents/bu,F,12.26,Current
-2026-12-14,3147,LA,Gulf Coast Ports,Corn,Gulf/Export,82.0,85.0,83.5,0.0,0.0,0.0,UNCH,cents/bu,H,5.285,Current
-2026-12-14,3147,LA,Gulf Coast Ports,Soybeans,Gulf/Export,114.0,116.0,115.0,0.0,0.0,0.0,UNCH,cents/bu,F,13.69,Current
-2026-12-14,3225,NE,Northwest,Corn,Country Elevators,-18.0,25.0,3.5,0.0,0.0,0.0,UNCH,cents/bu,H,4.5333,Current
-2026-12-14,3225,NE,Northeast,Corn,Country Elevators,-45.0,-21.0,-33.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.12,Current
-2026-12-14,3225,NE,Southwest,Corn,Country Elevators,-30.0,5.0,-12.5,0.0,5.0,2.5,UNCH-UP 5.00,cents/bu,H,4.35,Current
-2026-12-14,3225,NE,Southeast,Corn,Country Elevators,-45.0,-34.0,-39.5,0.0,0.0,0.0,UNCH,cents/bu,H,4.052,Current
-2026-12-14,3225,NE,South,Corn,Country Elevators,-35.0,-29.0,-32.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.1367,Current
-2026-12-14,3225,NE,East,Corn,Country Elevators,-48.0,-30.0,-39.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.066,Current
-2026-12-14,3225,NE,Central,Corn,Country Elevators,-44.0,-20.0,-32.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.162,Current
-2026-12-14,3225,NE,Northwest,Soybeans,Country Elevators,-150.0,-90.0,-120.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.406,Current
-2026-12-14,3225,NE,Southwest,Soybeans,Country Elevators,-95.0,-90.0,-92.5,0.0,0.0,0.0,UNCH,cents/bu,F,11.615,Current
-2026-12-14,3225,NE,Southeast,Soybeans,Country Elevators,-75.0,-60.0,-67.5,0.0,0.0,0.0,UNCH,cents/bu,H,11.861,Current
-2026-12-14,3225,NE,South,Soybeans,Country Elevators,-85.0,-80.0,-82.5,0.0,0.0,0.0,UNCH,cents/bu,F,11.7117,Current
-2026-12-14,3225,NE,East,Soybeans,Country Elevators,-88.0,-62.0,-75.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.849,Current
-2026-12-14,3225,NE,Central,Soybeans,Country Elevators,-88.0,-70.0,-79.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.764,Current
-2026-12-14,3463,IN,Northwest,Corn,Country Elevators,-5.0,20.0,7.5,0.0,0.0,0.0,UNCH,cents/bu,H,4.4833,Current
-2026-12-14,3463,IN,Northeast,Corn,Country Elevators,1.0,1.0,1.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.46,Current
-2026-12-14,3463,IN,Southwest,Corn,Country Elevators,-5.0,-5.0,-5.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.4,Current
-2026-12-14,3463,IN,North,Corn,Country Elevators,-5.0,2.0,-1.5,0.0,0.0,0.0,UNCH,cents/bu,Z,4.3931,Current
-2026-12-14,3463,IN,East,Corn,Country Elevators,-8.0,10.0,1.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.468,Current
-2026-12-14,3463,IN,West,Corn,Country Elevators,-9.0,15.0,3.0,0.0,10.0,5.0,UNCH-UP 10.00,cents/bu,H,4.4186,Current
-2026-12-14,3463,IN,Central,Corn,Country Elevators,-34.0,15.0,-9.5,0.0,0.0,0.0,UNCH,cents/bu,H,4.3843,Current
-2026-12-14,3463,IN,North,Corn,Terminal Elevators,5.0,5.0,5.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.5,Current
-2026-12-14,3463,IN,Ohio River,Corn,Barge,-22.0,12.0,-5.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.4517,Current
-2026-12-14,3463,IN,Northwest,Soybeans,Country Elevators,-20.0,-20.0,-20.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.34,Current
-2026-12-14,3463,IN,Northeast,Soybeans,Country Elevators,-5.0,-5.0,-5.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.49,Current
-2026-12-14,3463,IN,Southwest,Soybeans,Country Elevators,-5.0,-5.0,-5.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.49,Current
-2026-12-14,3463,IN,North,Soybeans,Country Elevators,-20.0,-10.0,-15.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.4025,Current
-2026-12-14,3463,IN,East,Soybeans,Country Elevators,-16.0,-3.0,-9.5,0.0,0.0,0.0,UNCH,cents/bu,F,12.47,Current
-2026-12-14,3463,IN,West,Soybeans,Country Elevators,-25.0,-11.0,-18.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.3867,Current
-2026-12-14,3463,IN,Central,Soybeans,Country Elevators,-27.0,-5.0,-16.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.3686,Current
-2026-12-14,3463,IN,(statewide),Soybeans,Mills & Processors,0.0,10.0,5.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.59,Current
-2026-12-14,3463,IN,Ohio River,Soybeans,Barge,35.0,35.0,35.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.89,Current
-2026-12-14,3463,IN,Ohio River,Soybeans,Barge,12.0,35.0,23.5,0.0,0.0,0.0,UNCH,cents/bu,F,12.8133,Current
-2026-12-14,2851,OH,Toledo - On River,Corn,Terminal Elevators,-5.0,4.0,-0.5,0.0,2.0,1.0,UNCH-UP 2.00,cents/bu,H,4.4533,Current
-2026-12-14,2851,OH,Toledo - Off River,Corn,Terminal Elevators,-3.0,-3.0,-3.0,-7.0,-7.0,-7.0,DN 7.00,cents/bu,H,4.42,Current
-2026-12-14,2851,OH,Ohio River,Corn,Barge,-16.0,-2.0,-9.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.3633,Current
-2026-12-14,2851,OH,East,Soybeans,Country Elevators,-60.0,-35.0,-47.5,0.0,0.0,0.0,UNCH,cents/bu,F,12.065,Current
-2026-12-14,2851,OH,Central,Soybeans,Country Elevators,0.0,0.0,0.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.54,Current
-2026-12-14,2851,OH,Toledo - On River,Soybeans,Terminal Elevators,-30.0,-30.0,-30.0,,,,,cents/bu,F,12.24,Current
-2026-12-14,2851,OH,Toledo - Off River,Soybeans,Terminal Elevators,-30.0,-30.0,-30.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.24,Current
-2026-12-14,2851,OH,(statewide),Soybeans,Mills & Processors,-10.0,0.0,-5.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.515,Current
-2026-12-14,2851,OH,Ohio River,Soybeans,Barge,2.0,19.0,10.5,0.0,0.0,0.0,UNCH,cents/bu,F,12.6733,Current
-2026-12-14,2932,MO,Northwest,Corn,Country Elevators,-50.0,0.0,-25.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.2,Current
-2026-12-14,2932,MO,North Central,Corn,Country Elevators,-35.0,-35.0,-35.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.1,Current
-2026-12-14,2932,MO,Southwest,Corn,Country Elevators,5.0,0.0,2.5,0.0,5.0,2.5,UP 5.00-UNCH,cents/bu,Z,4.3763,Current
-2026-12-14,2932,MO,Central,Corn,Country Elevators,-30.0,-25.0,-27.5,0.0,0.0,0.0,UNCH,cents/bu,H,4.1833,Current
-2026-12-14,2932,MO,West Central,Corn,Country Elevators,-25.0,0.0,-12.5,0.0,0.0,0.0,UNCH,cents/bu,H,4.325,Current
-2026-12-14,2932,MO,Northeast Missouri,Corn,Barge,-23.0,-20.0,-21.5,0.0,0.0,0.0,UNCH,cents/bu,H,4.23,Current
-2026-12-14,2932,MO,River Southeast Missouri,Corn,Barge,10.0,21.0,15.5,0.0,0.0,0.0,UNCH,cents/bu,H,4.615,Current
-2026-12-14,2932,MO,St. Louis MS River,Corn,Mills & Processors,17.0,19.0,18.0,-2.0,0.0,-1.0,DN 2.00-UNCH,cents/bu,H,4.63,Current
-2026-12-14,2932,MO,St. Joseph,Corn,Mills & Processors,0.0,0.0,0.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.45,Current
-2026-12-14,2932,MO,Kansas City,Corn,Mills & Processors,10.0,10.0,10.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.55,Current
-2026-12-14,2932,MO,Northwest,Soybeans,Country Elevators,-70.0,-25.0,-47.5,0.0,0.0,0.0,UNCH,cents/bu,F,12.065,Current
-2026-12-14,2932,MO,North Central,Soybeans,Country Elevators,-40.0,-40.0,-40.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.14,Current
-2026-12-14,2932,MO,Northeast,Soybeans,Country Elevators,-33.0,-33.0,-33.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.21,Current
-2026-12-14,2932,MO,Southwest,Soybeans,Country Elevators,-40.0,-35.0,-37.5,0.0,0.0,0.0,UNCH,cents/bu,F,12.165,Current
-2026-12-14,2932,MO,Central,Soybeans,Country Elevators,-35.0,-25.0,-30.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.24,Current
-2026-12-14,2932,MO,West Central,Soybeans,Country Elevators,-35.0,-25.0,-30.0,-10.0,0.0,-5.0,DN 10.00-UNCH,cents/bu,F,12.24,Current
-2026-12-14,2932,MO,Northeast Missouri,Soybeans,Barge,-10.0,-5.0,-7.5,0.0,0.0,0.0,UNCH,cents/bu,F,12.4733,Current
-2026-12-14,2932,MO,River Southeast Missouri,Soybeans,Barge,41.0,48.0,44.5,0.0,0.0,0.0,UNCH,cents/bu,F,12.9975,Current
-2026-12-14,2932,MO,St. Louis MS River,Soybeans,Mills & Processors,47.0,48.0,47.5,0.0,0.0,0.0,UNCH,cents/bu,F,13.015,Current
-2026-12-14,2932,MO,St. Joseph,Soybeans,Mills & Processors,-40.0,-30.0,-35.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.1725,Current
-2026-12-14,2932,MO,Kansas City,Soybeans,Mills & Processors,-30.0,5.0,-12.5,0.0,0.0,0.0,UNCH,cents/bu,H,12.38,Current
-2026-12-14,3049,MN,South,Corn,Country Elevators,-60.0,-32.0,-46.0,0.0,5.0,2.5,UP 5.00-UNCH,cents/bu,H,4.0333,Current
-2026-12-14,3049,MN,South,Soybeans,Country Elevators,-71.0,-55.0,-63.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.925,Current
-2026-12-14,2886,KS,Northwest,Corn,Country Elevators,-15.0,-15.0,-15.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.3,Current
-2026-12-14,2886,KS,Southwest,Corn,Country Elevators,5.0,25.0,15.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.5913,Current
-2026-12-14,2886,KS,South,Corn,Country Elevators,10.0,10.0,10.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.55,Current
-2026-12-14,2886,KS,West,Corn,Country Elevators,-35.0,5.0,-15.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.35,Current
-2026-12-14,2886,KS,Central,Corn,Country Elevators,-35.0,-35.0,-35.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.1,Current
-2026-12-14,2886,KS,Northeast,Corn,Terminal Elevators,-10.0,-10.0,-10.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.35,Current
-2026-12-14,2886,KS,Southeast,Corn,Terminal Elevators,-45.0,-45.0,-45.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.0,Current
-2026-12-14,2886,KS,North,Corn,Terminal Elevators,-45.0,-45.0,-45.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.0,Current
-2026-12-14,2886,KS,South,Corn,Terminal Elevators,-44.0,-20.0,-32.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.1175,Current
-2026-12-14,2886,KS,East,Corn,Terminal Elevators,-40.0,-40.0,-40.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.05,Current
-2026-12-14,2886,KS,Central,Corn,Terminal Elevators,-45.0,-40.0,-42.5,0.0,0.0,0.0,UNCH,cents/bu,H,4.025,Current
-2026-12-14,2886,KS,Northwest,Soybeans,Country Elevators,-95.0,-95.0,-95.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.59,Current
-2026-12-14,2886,KS,Southwest,Soybeans,Country Elevators,-70.0,-70.0,-70.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.84,Current
-2026-12-14,2886,KS,South,Soybeans,Country Elevators,-70.0,-70.0,-70.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.84,Current
-2026-12-14,2886,KS,West,Soybeans,Country Elevators,-110.0,-110.0,-110.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.44,Current
-2026-12-14,2886,KS,Northeast,Soybeans,Terminal Elevators,-15.0,-15.0,-15.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.39,Current
-2026-12-14,2886,KS,Southeast,Soybeans,Terminal Elevators,-55.0,-55.0,-55.0,-10.0,-10.0,-10.0,DN 10.00,cents/bu,F,11.99,Current
-2026-12-14,2886,KS,North,Soybeans,Terminal Elevators,-60.0,-60.0,-60.0,-4.0,-4.0,-4.0,DN 4.00,cents/bu,H,11.905,Current
-2026-12-14,2886,KS,South,Soybeans,Terminal Elevators,-49.0,-5.0,-27.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.199,Current
-2026-12-14,2886,KS,East,Soybeans,Terminal Elevators,-50.0,-50.0,-50.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.04,Current
-2026-12-14,2886,KS,Central,Soybeans,Terminal Elevators,-45.0,-40.0,-42.5,0.0,0.0,0.0,UNCH,cents/bu,H,12.1117,Current
-2026-12-14,2886,KS,Southeast,Soybeans,Mills & Processors,20.0,20.0,20.0,0.0,0.0,0.0,UNCH,cents/bu,H,12.705,Current
-2026-12-14,2886,KS,South,Soybeans,Mills & Processors,15.0,15.0,15.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.69,Current
-2026-12-14,2886,KS,East,Soybeans,Mills & Processors,10.0,10.0,10.0,0.0,0.0,0.0,UNCH,cents/bu,H,12.605,Current
-2026-12-14,2892,KY,Purchase,Corn,Country Elevators,15.0,15.0,15.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.6,Current
-2026-12-14,2892,KY,Green River,Corn,Country Elevators,0.0,0.0,0.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.45,Current
-2026-12-14,2892,KY,Pennyrile,Corn,Country Elevators,-20.0,9.0,-5.5,0.0,7.0,3.5,UNCH-UP 7.00,cents/bu,H,4.34,Current
-2026-12-14,2892,KY,Louisville,Corn,Country Elevators,-21.0,-21.0,-21.0,0.0,0.0,0.0,UNCH,cents/bu,Z,4.0425,Current
-2026-12-14,2892,KY,Bluegrass,Corn,Country Elevators,-25.0,-25.0,-25.0,0.0,0.0,0.0,UNCH,cents/bu,Z,4.0025,Current
-2026-12-14,2892,KY,Ohio River - Upper,Corn,Barge,-16.0,-2.0,-9.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.36,Current
-2026-12-14,2892,KY,Ohio River - Lower,Corn,Barge,-7.0,13.0,3.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.515,Current
-2026-12-14,2892,KY,Purchase,Corn,Barge,-2.0,18.0,8.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.5581,Current
-2026-12-14,2892,KY,Purchase,Soybeans,Country Elevators,30.0,30.0,30.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.84,Current
-2026-12-14,2892,KY,Green River,Soybeans,Country Elevators,-45.0,-45.0,-45.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.09,Current
-2026-12-14,2892,KY,Pennyrile,Soybeans,Country Elevators,-15.0,35.0,10.0,-2.0,0.0,-1.0,UNCH-DN 2.00,cents/bu,F,12.49,Current
-2026-12-14,2892,KY,Louisville,Soybeans,Country Elevators,-63.0,-63.0,-63.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.91,Current
-2026-12-14,2892,KY,Bluegrass,Soybeans,Country Elevators,-50.0,-50.0,-50.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.04,Current
-2026-12-14,2892,KY,Ohio River - Upper,Soybeans,Barge,19.0,22.0,20.5,0.0,0.0,0.0,UNCH,cents/bu,F,12.745,Current
-2026-12-14,2892,KY,Ohio River - Lower,Soybeans,Barge,20.0,40.0,30.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.84,Current
-2026-12-14,2892,KY,Purchase,Soybeans,Barge,28.0,48.0,38.0,0.0,3.0,1.5,UP 3.00-UNCH,cents/bu,F,12.9225,Current
-2026-12-14,2960,AR,"Mississippi River Elaine, AR",Corn,Country Elevators,20.0,20.0,20.0,0.0,0.0,0.0,UNCH,cents/bu,H,0.01,Current
-2026-12-14,2960,AR,"Helena, AR",Corn,Country Elevators,20.0,20.0,20.0,0.0,0.0,0.0,UNCH,cents/bu,H,0.01,Current
-2026-12-14,2960,AR,"Osceola, AR",Corn,Country Elevators,14.0,14.0,14.0,0.0,0.0,0.0,UNCH,cents/bu,H,0.01,Current
-2026-12-14,2960,AR,"West Memphis, AR",Corn,Country Elevators,23.0,23.0,23.0,0.0,0.0,0.0,UNCH,cents/bu,H,0.01,Current
-2026-12-14,2960,AR,"East Jonesboro, AR",Soybeans,Country Elevators,-45.0,-45.0,-45.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.09,Current
-2026-12-14,2960,AR,"Pendleton, AR",Soybeans,Country Elevators,-20.0,-20.0,-20.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.34,Current
-2026-12-14,2960,AR,"Wheatley, AR",Soybeans,Country Elevators,-30.0,-30.0,-30.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.24,Current
-2026-12-14,2960,AR,"Arkansas River Des Arc, AR",Soybeans,Country Elevators,-35.0,-35.0,-35.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.19,Current
-2026-12-14,2960,AR,"Mississippi River Elaine, AR",Soybeans,Country Elevators,52.0,52.0,52.0,0.0,0.0,0.0,UNCH,cents/bu,F,0.1025,Current
-2026-12-14,2960,AR,"Helena, AR",Soybeans,Country Elevators,52.0,52.0,52.0,0.0,0.0,0.0,UNCH,cents/bu,F,0.1025,Current
-2026-12-14,2960,AR,"Osceola, AR",Soybeans,Country Elevators,50.0,50.0,50.0,0.0,0.0,0.0,UNCH,cents/bu,F,0.1025,Current
-2026-12-14,2960,AR,"West Memphis, AR",Soybeans,Country Elevators,48.0,48.0,48.0,0.0,0.0,0.0,UNCH,cents/bu,F,0.1025,Current
-2026-12-14,2960,AR,"Stuttgart, AR",Soybeans,Mills & Processors,-20.0,-20.0,-20.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.34,Current
-2026-12-14,3100,OK,"Northwest Hooker, OK",Corn,Country Elevators,40.0,40.0,40.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.85,Current
-2026-12-14,3100,OK,"Keyes, OK",Corn,Country Elevators,35.0,35.0,35.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.8,Current
-2026-12-14,3100,OK,"North Central Manchester, OK",Corn,Country Elevators,-45.0,-45.0,-45.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.0,Current
-2026-12-14,3100,OK,"Medford, OK",Corn,Country Elevators,-45.0,-45.0,-45.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.0,Current
-2026-12-14,3100,OK,"Ponca City, OK",Corn,Country Elevators,-40.0,-40.0,-40.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.05,Current
-2026-12-14,3100,OK,"Southwest Lawton, OK",Corn,Country Elevators,25.0,25.0,25.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.7,Current
-2026-12-14,3100,OK,"West Weatherford, OK",Corn,Country Elevators,10.0,10.0,10.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.55,Current
-2026-12-14,3100,OK,"Northwest Buffalo, OK",Soybeans,Country Elevators,-75.0,-75.0,-75.0,-10.0,-10.0,-10.0,DN 10.00,cents/bu,F,11.79,Current
-2026-12-14,3100,OK,"North Central Alva, OK",Soybeans,Country Elevators,-60.0,-60.0,-60.0,-10.0,-10.0,-10.0,DN 10.00,cents/bu,F,11.94,Current
-2026-12-14,3100,OK,"Manchester, OK",Soybeans,Country Elevators,-55.0,-55.0,-55.0,-10.0,-10.0,-10.0,DN 10.00,cents/bu,F,11.99,Current
-2026-12-14,3100,OK,"Medford, OK",Soybeans,Country Elevators,-60.0,-60.0,-60.0,-10.0,-10.0,-10.0,DN 10.00,cents/bu,F,11.94,Current
-2026-12-14,3100,OK,"Ponca City, OK",Soybeans,Country Elevators,-60.0,-60.0,-60.0,-10.0,-10.0,-10.0,DN 10.00,cents/bu,F,11.94,Current
-2026-12-14,3100,OK,"West Weatherford, OK",Soybeans,Country Elevators,-80.0,-80.0,-80.0,-10.0,-10.0,-10.0,DN 10.00,cents/bu,F,11.74,Current
-2026-12-14,3100,OK,"Central Stillwater, OK",Soybeans,Country Elevators,-48.0,-48.0,-48.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.06,Current
-2026-12-14,2912,CO,North Central,Corn,Country Elevators,75.0,85.0,80.0,0.0,0.0,0.0,UNCH,cents/bu,H,5.25,Current
-2026-12-14,2912,CO,Northeast,Corn,Country Elevators,0.0,35.0,17.5,0.0,0.0,0.0,UNCH,cents/bu,H,4.6295,Current
-2026-12-14,2912,CO,Southeast,Corn,Country Elevators,-20.0,0.0,-10.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.35,Current
-2026-12-14,2912,CO,East,Corn,Country Elevators,12.0,45.0,28.5,0.0,0.0,0.0,UNCH,cents/bu,H,4.72,Current
-2026-12-14,2912,CO,Northeast,Soybeans,Country Elevators,-90.0,-90.0,-90.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.64,Current
-2026-12-14,2912,CO,East,Soybeans,Country Elevators,-90.0,-90.0,-90.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.64,Current
-2026-12-14,3088,TN,Northwest,Corn,Country Elevators,0.0,-10.0,-5.0,0.0,0.0,0.0,UNCH,cents/bu,Z,4.3175,Current
-2026-12-14,3088,TN,North Central,Corn,Country Elevators,-25.0,-20.0,-22.5,0.0,0.0,0.0,UNCH,cents/bu,H,4.225,Current
-2026-12-14,3088,TN,South Central,Corn,Country Elevators,40.0,40.0,40.0,0.0,0.0,0.0,UNCH,cents/bu,H,0.01,Current
-2026-12-14,3088,TN,West,Corn,Country Elevators,40.0,40.0,40.0,5.0,5.0,5.0,UP 5.00,cents/bu,H,0.06,Current
-2026-12-14,3088,TN,West Central,Corn,Country Elevators,0.0,0.0,0.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.45,Current
-2026-12-14,3088,TN,West,Corn,Terminal Elevators,25.0,26.0,25.5,-1.0,0.0,-0.5,DN 1.00-UNCH,cents/bu,H,4.705,Current
-2026-12-14,3088,TN,Mississippi River,Corn,Barge,17.0,22.0,19.5,0.0,0.0,0.0,UNCH,cents/bu,H,4.6425,Current
-2026-12-14,3088,TN,Northwest,Soybeans,Country Elevators,-30.0,-25.0,-27.5,0.0,0.0,0.0,UNCH,cents/bu,F,12.2617,Current
-2026-12-14,3088,TN,North Central,Soybeans,Country Elevators,-15.0,20.0,2.5,0.0,0.0,0.0,UNCH,cents/bu,F,12.565,Current
-2026-12-14,3088,TN,South Central,Soybeans,Country Elevators,10.0,10.0,10.0,0.0,0.0,0.0,UNCH,cents/bu,F,0.1025,Current
-2026-12-14,3088,TN,West Central,Soybeans,Country Elevators,25.0,25.0,25.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.79,Current
-2026-12-14,3088,TN,West,Soybeans,Terminal Elevators,51.0,60.0,55.5,-3.0,5.0,1.0,DN 3.00-UP 5.00,cents/bu,F,13.095,Current
-2026-12-14,3088,TN,Mississippi River,Soybeans,Barge,47.0,48.0,47.5,0.0,0.0,0.0,UNCH,cents/bu,F,13.015,Current
-2026-12-14,3156,NC,"Southeast Autryville, NC",Corn,Country Elevators,50.0,50.0,50.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.95,Current
-2026-12-14,3156,NC,"Rose Hill, NC",Corn,Country Elevators,75.0,75.0,75.0,0.0,0.0,0.0,UNCH,cents/bu,H,5.2,Current
-2026-12-14,3156,NC,"North Ararat, NC",Corn,Country Elevators,1.0,1.0,1.0,0.0,0.0,0.0,UNCH,cents/bu,Z,0.02,Current
-2026-12-14,3156,NC,"West Shelby, NC",Corn,Country Elevators,30.0,30.0,30.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.75,Current
-2026-12-14,3156,NC,"Coastal Elizabeth City, NC",Corn,Country Elevators,15.0,15.0,15.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.6,Current
-2026-12-14,3156,NC,"Warsaw, NC",Corn,Country Elevators,95.0,95.0,95.0,0.0,0.0,0.0,UNCH,cents/bu,H,5.4,Current
-2026-12-14,3156,NC,"Northeast Cofield, NC",Corn,Mills & Processors,15.0,15.0,15.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.6,Current
-2026-12-14,3156,NC,"Nashville, NC",Corn,Mills & Processors,100.0,100.0,100.0,0.0,0.0,0.0,UNCH,cents/bu,H,5.45,Current
-2026-12-14,3156,NC,"Southeast Bladenboro, NC",Corn,Mills & Processors,1.15,1.15,1.15,0.0,0.0,0.0,UNCH,cents/bu,H,4.4615,Current
-2026-12-14,3156,NC,"Laurinburg, NC",Corn,Mills & Processors,1.25,1.25,1.25,0.0,0.0,0.0,UNCH,cents/bu,H,4.4625,Current
-2026-12-14,3156,NC,"Pantego, NC",Corn,Mills & Processors,40.0,40.0,40.0,0.0,0.0,0.0,UNCH,cents/bu,H,0.01,Current
-2026-12-14,3156,NC,"Warsaw, NC",Corn,Mills & Processors,75.0,75.0,75.0,0.0,0.0,0.0,UNCH,cents/bu,H,5.2,Current
-2026-12-14,3156,NC,"Southeast Autryville, NC",Soybeans,Country Elevators,-40.0,-40.0,-40.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.14,Current
-2026-12-14,3156,NC,"Bladenboro, NC",Soybeans,Country Elevators,-10.0,-10.0,-10.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.44,Current
-2026-12-14,3156,NC,"Calypso, NC",Soybeans,Country Elevators,-30.0,-30.0,-30.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.24,Current
-2026-12-14,3156,NC,"Chadbourn, NC",Soybeans,Country Elevators,0.0,0.0,0.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.54,Current
-2026-12-14,3156,NC,"Clinton, NC",Soybeans,Country Elevators,-30.0,-30.0,-30.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.24,Current
-2026-12-14,3156,NC,"Four Oaks, NC",Soybeans,Country Elevators,-30.0,-30.0,-30.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.24,Current
-2026-12-14,3156,NC,"Red Springs, NC",Soybeans,Country Elevators,0.0,0.0,0.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.54,Current
-2026-12-14,3156,NC,"Walstonburg, NC",Soybeans,Country Elevators,-25.0,-25.0,-25.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.29,Current
-2026-12-14,3156,NC,"Whiteville, NC",Soybeans,Country Elevators,15.0,15.0,15.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.69,Current
-2026-12-14,3156,NC,"North Ararat, NC",Soybeans,Country Elevators,-1.0,-1.0,-1.0,0.0,0.0,0.0,UNCH,cents/bu,F,0.1025,Current
-2026-12-14,3156,NC,"West Shelby, NC",Soybeans,Country Elevators,-65.0,-65.0,-65.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.89,Current
-2026-12-14,3156,NC,"Central La Grange, NC",Soybeans,Country Elevators,-40.0,-40.0,-40.0,0.0,0.0,0.0,UNCH,cents/bu,F,0.1025,Current
-2026-12-14,3156,NC,"Coastal Elizabeth City, NC",Soybeans,Country Elevators,-35.0,-35.0,-35.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.19,Current
-2026-12-14,3156,NC,"Hobbsville, NC",Soybeans,Country Elevators,0.0,0.0,0.0,0.0,0.0,0.0,UNCH,cents/bu,F,0.1025,Current
-2026-12-14,3156,NC,"Warsaw, NC",Soybeans,Country Elevators,-40.0,-40.0,-40.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.14,Current
-2026-12-14,3156,NC,"Northeast Cofield, NC",Soybeans,Mills & Processors,0.0,0.0,0.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.54,Current
-2026-12-14,3156,NC,"Southeast Fayetteville, NC",Soybeans,Mills & Processors,45.0,45.0,45.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.99,Current
-2026-12-14,3156,NC,"Selma, NC",Soybeans,Mills & Processors,25.0,25.0,25.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.79,Current
-2026-12-14,3167,VA,Norfolk Producer,Corn,Country Elevators,5.0,5.0,5.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.5,Current
-2026-12-14,3167,VA,Area Petersburg Area,Corn,Country Elevators,0.0,0.0,0.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.45,Current
-2026-12-14,3167,VA,Middle Peninsula,Corn,Country Elevators,-10.0,-10.0,-10.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.35,Current
-2026-12-14,3167,VA,Area Harrisonburg Area,Corn,Country Elevators,80.0,75.0,77.5,0.0,0.0,0.0,UNCH,cents/bu,Z,5.1017,Current
-2026-12-14,3167,VA,Wakefield Area,Corn,Country Elevators,20.0,40.0,30.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.75,Current
-2026-12-14,3167,VA,Eastern Shore,Corn,Country Elevators,3.0,3.0,3.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.48,Current
-2026-12-14,3167,VA,Norfolk Terminal,Corn,Terminal Elevators,40.0,40.0,40.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.85,Current
-2026-12-14,3167,VA,Norfolk Producer,Soybeans,Country Elevators,0.0,0.0,0.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.54,Current
-2026-12-14,3167,VA,Area Petersburg Area,Soybeans,Country Elevators,-15.0,-15.0,-15.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.39,Current
-2026-12-14,3167,VA,Middle Peninsula,Soybeans,Country Elevators,-45.0,-45.0,-45.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.09,Current
-2026-12-14,3167,VA,Area Harrisonburg Area,Soybeans,Country Elevators,-75.0,-75.0,-75.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.79,Current
-2026-12-14,3167,VA,Wakefield Area,Soybeans,Country Elevators,20.0,25.0,22.5,0.0,0.0,0.0,UNCH,cents/bu,F,12.765,Current
-2026-12-14,3167,VA,Eastern Shore,Soybeans,Country Elevators,-104.0,-94.0,-99.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.55,Current
-2026-12-14,3167,VA,Norfolk Terminal,Soybeans,Terminal Elevators,45.0,45.0,45.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.99,Current
-2026-12-14,3167,VA,Area Richmond Area,Soybeans,Terminal Elevators,5.0,5.0,5.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.59,Current
-2026-12-14,3186,SD,North Central,Corn,Country Elevators,-85.0,-75.0,-80.0,0.0,0.0,0.0,UNCH,cents/bu,H,3.6529,Current
-2026-12-14,3186,SD,Northeast,Corn,Country Elevators,-92.0,-65.0,-78.5,0.0,0.0,0.0,UNCH,cents/bu,H,3.6411,Current
-2026-12-14,3186,SD,Southeast,Corn,Country Elevators,-60.0,-40.0,-50.0,0.0,0.0,0.0,UNCH,cents/bu,H,3.9354,Current
-2026-12-14,3186,SD,Central,Corn,Country Elevators,-90.0,-75.0,-82.5,0.0,0.0,0.0,UNCH,cents/bu,H,3.65,Current
-2026-12-14,3186,SD,East Central,Corn,Country Elevators,-90.0,-45.0,-67.5,0.0,5.0,2.5,UNCH-UP 5.00,cents/bu,H,3.79,Current
-2026-12-14,3186,SD,North Central,Soybeans,Country Elevators,-75.0,-50.0,-62.5,0.0,0.0,0.0,UNCH,cents/bu,H,11.8717,Current
-2026-12-14,3186,SD,Northeast,Soybeans,Country Elevators,-90.0,-65.0,-77.5,0.0,0.0,0.0,UNCH,cents/bu,H,11.7289,Current
-2026-12-14,3186,SD,Southeast,Soybeans,Country Elevators,-69.0,-42.0,-55.5,-1.0,0.0,-0.5,DN 1.00-UNCH,cents/bu,H,11.9596,Current
-2026-12-14,3186,SD,Central,Soybeans,Country Elevators,-75.0,-65.0,-70.0,0.0,0.0,0.0,UNCH,cents/bu,H,11.7883,Current
-2026-12-14,3186,SD,East Central,Soybeans,Country Elevators,-85.0,-30.0,-57.5,0.0,0.0,0.0,UNCH,cents/bu,H,11.8941,Current
-2026-12-14,3239,WY,Southeast,Corn,Country Elevators,0.0,25.0,12.5,0.0,0.0,0.0,UNCH,cents/bu,H,4.6167,Current
-2026-12-14,3878,ND,Northwest,Corn,Country Elevators,-80.0,-80.0,-80.0,0.0,0.0,0.0,UNCH,cents/bu,H,3.65,Current
-2026-12-14,3878,ND,North Central,Corn,Country Elevators,-80.0,-70.0,-75.0,0.0,0.0,0.0,UNCH,cents/bu,H,3.6833,Current
-2026-12-14,3878,ND,Northeast,Corn,Country Elevators,-95.0,-75.0,-85.0,0.0,0.0,0.0,UNCH,cents/bu,H,3.6125,Current
-2026-12-14,3878,ND,Central,Corn,Country Elevators,-80.0,-60.0,-70.0,0.0,0.0,0.0,UNCH,cents/bu,H,3.75,Current
-2026-12-14,3878,ND,East Central,Corn,Country Elevators,-80.0,-60.0,-70.0,0.0,0.0,0.0,UNCH,cents/bu,H,3.7688,Current
-2026-12-14,3878,ND,Northwest,Soybeans,Country Elevators,-75.0,-75.0,-75.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.79,Current
-2026-12-14,3878,ND,North Central,Soybeans,Country Elevators,-75.0,-50.0,-62.5,0.0,0.0,0.0,UNCH,cents/bu,F,11.8775,Current
-2026-12-14,3878,ND,Northeast,Soybeans,Country Elevators,-80.0,-60.0,-70.0,0.0,0.0,0.0,UNCH,cents/bu,H,11.8175,Current
-2026-12-14,3878,ND,Central,Soybeans,Country Elevators,-65.0,-45.0,-55.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.95,Current
-2026-12-14,3878,ND,East Central,Soybeans,Country Elevators,-65.0,-45.0,-55.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.0144,Current
-2026-12-14,3046,MN,Minneapolis,Soybeans,Terminal Elevators,-70.0,-40.0,-55.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.99,Current
+2026-12-15,3192,IL,North Central,Corn,Country Elevators,-35.0,-10.0,-22.5,0.0,3.0,1.5,UNCH-UP 3.00,cents/bu,H,4.1825,Current
+2026-12-15,3192,IL,Southwest,Corn,Country Elevators,-40.0,-10.0,-25.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.2025,Current
+2026-12-15,3192,IL,South Central,Corn,Country Elevators,-32.0,-14.0,-23.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.2204,Current
+2026-12-15,3192,IL,North,Corn,Country Elevators,-43.0,-15.0,-29.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.1532,Current
+2026-12-15,3192,IL,West,Corn,Country Elevators,-47.0,-23.0,-35.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.1075,Current
+2026-12-15,3192,IL,Wabash,Corn,Country Elevators,-15.0,-10.0,-12.5,0.0,3.0,1.5,UNCH-UP 3.00,cents/bu,H,4.3,Current
+2026-12-15,3192,IL,Little Egypt,Corn,Country Elevators,-40.0,17.0,-11.5,0.0,0.0,0.0,UNCH,cents/bu,H,4.25,Current
+2026-12-15,3192,IL,Central,Corn,Mills & Processors,-23.0,12.0,-5.5,-5.0,4.0,-0.5,DN 5.00-UP 4.00,cents/bu,H,4.4142,Current
+2026-12-15,3192,IL,Chicago,Corn,Mills & Processors,5.0,20.0,12.5,0.0,0.0,0.0,UNCH,cents/bu,H,4.5625,Current
+2026-12-15,3192,IL,Mississippi River,Corn,Barge,17.0,17.0,17.0,-2.0,-2.0,-2.0,DN 2.00,cents/bu,H,4.6075,Current
+2026-12-15,3192,IL,North Illinois River,Corn,Barge,-30.0,-17.0,-23.5,0.0,0.0,0.0,UNCH,cents/bu,H,4.2175,Current
+2026-12-15,3192,IL,South Illinois River,Corn,Barge,-12.0,-9.0,-10.5,-3.0,-2.0,-2.5,DN 3.00-DN 2.00,cents/bu,H,4.3375,Current
+2026-12-15,3192,IL,North Central,Soybeans,Country Elevators,-40.0,-14.0,-27.0,-1.0,0.0,-0.5,UNCH-DN 1.00,cents/bu,F,12.1788,Current
+2026-12-15,3192,IL,Southwest,Soybeans,Country Elevators,-15.0,18.0,1.5,0.0,1.0,0.5,UNCH-UP 1.00,cents/bu,F,12.4064,Current
+2026-12-15,3192,IL,South Central,Soybeans,Country Elevators,-25.0,-8.0,-16.5,2.0,3.0,2.5,UP 2.00-UP 3.00,cents/bu,F,12.2371,Current
+2026-12-15,3192,IL,North,Soybeans,Country Elevators,-57.0,-24.0,-40.5,0.0,2.0,1.0,UNCH-UP 2.00,cents/bu,F,12.0217,Current
+2026-12-15,3192,IL,West,Soybeans,Country Elevators,-49.0,-15.0,-32.0,0.0,2.0,1.0,UP 2.00-UNCH,cents/bu,F,12.121,Current
+2026-12-15,3192,IL,Wabash,Soybeans,Country Elevators,-20.0,-15.0,-17.5,0.0,0.0,0.0,UNCH,cents/bu,F,12.2283,Current
+2026-12-15,3192,IL,Little Egypt,Soybeans,Country Elevators,-15.0,47.0,16.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.5,Current
+2026-12-15,3192,IL,Chicago,Soybeans,Terminal Elevators,-5.0,30.0,12.5,0.0,0.0,0.0,UNCH,cents/bu,F,12.53,Current
+2026-12-15,3192,IL,Central,Soybeans,Mills & Processors,10.0,20.0,15.0,0.0,4.0,2.0,UP 4.00-UNCH,cents/bu,F,12.529,Current
+2026-12-15,3192,IL,Mississippi River,Soybeans,Barge,47.0,47.0,47.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.875,Current
+2026-12-15,3192,IL,North Illinois River,Soybeans,Barge,-1.0,10.0,4.5,0.0,0.0,0.0,UNCH,cents/bu,F,12.4483,Current
+2026-12-15,3192,IL,South Illinois River,Soybeans,Barge,13.0,13.0,13.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.535,Current
+2026-12-15,2850,IA,Northwest,Corn,Country Elevators,-40.0,-15.0,-27.5,0.0,0.0,0.0,UNCH,cents/bu,H,4.1332,Current
+2026-12-15,2850,IA,North Central,Corn,Country Elevators,-45.0,-20.0,-32.5,0.0,0.0,0.0,UNCH,cents/bu,H,4.0835,Current
+2026-12-15,2850,IA,Northeast,Corn,Country Elevators,-49.0,-26.0,-37.5,0.0,2.0,1.0,UNCH-UP 2.00,cents/bu,H,4.0864,Current
+2026-12-15,2850,IA,Southwest,Corn,Country Elevators,-36.0,-18.0,-27.0,0.0,2.0,1.0,UP 2.00-UNCH,cents/bu,H,4.1275,Current
+2026-12-15,2850,IA,South Central,Corn,Country Elevators,-35.0,-23.0,-29.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.1246,Current
+2026-12-15,2850,IA,Southeast,Corn,Country Elevators,-51.0,-12.0,-31.5,0.0,4.0,2.0,UP 4.00-UNCH,cents/bu,H,4.0792,Current
+2026-12-15,2850,IA,Southwest,Corn,Terminal Elevators,-12.0,-5.0,-8.5,0.0,3.0,1.5,UP 3.00-UNCH,cents/bu,H,4.3525,Current
+2026-12-15,2850,IA,Northwest,Soybeans,Country Elevators,-72.0,-52.0,-62.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.7793,Current
+2026-12-15,2850,IA,North Central,Soybeans,Country Elevators,-77.0,-57.0,-67.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.737,Current
+2026-12-15,2850,IA,Northeast,Soybeans,Country Elevators,-88.0,-67.0,-77.5,-2.0,0.0,-1.0,DN 2.00-UNCH,cents/bu,F,11.6194,Current
+2026-12-15,2850,IA,Southwest,Soybeans,Country Elevators,-72.0,-58.0,-65.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.7779,Current
+2026-12-15,2850,IA,South Central,Soybeans,Country Elevators,-85.0,-50.0,-67.5,0.0,0.0,0.0,UNCH,cents/bu,F,11.7121,Current
+2026-12-15,2850,IA,Southeast,Soybeans,Country Elevators,-87.0,-49.0,-68.0,0.0,5.0,2.5,UNCH-UP 5.00,cents/bu,F,11.7133,Current
+2026-12-15,2850,IA,Southwest,Soybeans,Terminal Elevators,-60.0,-60.0,-60.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.805,Current
+2026-12-15,2850,IA,(statewide),Soybeans,Mills & Processors,-55.0,-30.0,-42.5,-5.0,0.0,-2.5,UNCH-DN 5.00,cents/bu,F,11.965,Current
+2026-12-15,3043,IA-MN,North Iowa MS,Corn,Barge,-56.0,-25.0,-40.5,0.0,0.0,0.0,UNCH,cents/bu,H,4.0475,Current
+2026-12-15,3043,IA-MN,River South Iowa MS,Corn,Barge,-25.0,-25.0,-25.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.1875,Current
+2026-12-15,3043,IA-MN,North Iowa MS,Soybeans,Barge,-70.0,-32.0,-51.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.945,Current
+2026-12-15,3043,IA-MN,River South Iowa MS,Soybeans,Barge,-28.0,-28.0,-28.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.125,Current
+2026-12-15,3147,LA,Gulf Coast Ports,Corn,Gulf/Export,82.0,85.0,83.5,0.0,0.0,0.0,UNCH,cents/bu,H,5.2725,Current
+2026-12-15,3147,LA,Gulf Coast Ports,Soybeans,Gulf/Export,114.0,116.0,115.0,0.0,0.0,0.0,UNCH,cents/bu,F,13.555,Current
+2026-12-15,3225,NE,Northwest,Corn,Country Elevators,-18.0,25.0,3.5,0.0,0.0,0.0,UNCH,cents/bu,H,4.5208,Current
+2026-12-15,3225,NE,Northeast,Corn,Country Elevators,-35.0,-28.0,-31.5,-7.0,10.0,1.5,UP 10.00-DN 7.00,cents/bu,H,4.1225,Current
+2026-12-15,3225,NE,Southwest,Corn,Country Elevators,-30.0,5.0,-12.5,0.0,0.0,0.0,UNCH,cents/bu,H,4.3375,Current
+2026-12-15,3225,NE,Southeast,Corn,Country Elevators,-45.0,-34.0,-39.5,0.0,0.0,0.0,UNCH,cents/bu,H,4.0395,Current
+2026-12-15,3225,NE,South,Corn,Country Elevators,-35.0,-29.0,-32.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.1242,Current
+2026-12-15,3225,NE,East,Corn,Country Elevators,-48.0,-30.0,-39.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.0535,Current
+2026-12-15,3225,NE,Central,Corn,Country Elevators,-42.0,-20.0,-31.0,0.0,2.0,1.0,UP 2.00-UNCH,cents/bu,H,4.1535,Current
+2026-12-15,3225,NE,Northwest,Soybeans,Country Elevators,-150.0,-90.0,-120.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.265,Current
+2026-12-15,3225,NE,Southwest,Soybeans,Country Elevators,-95.0,-90.0,-92.5,0.0,0.0,0.0,UNCH,cents/bu,F,11.48,Current
+2026-12-15,3225,NE,Southeast,Soybeans,Country Elevators,-75.0,-60.0,-67.5,0.0,0.0,0.0,UNCH,cents/bu,H,11.723,Current
+2026-12-15,3225,NE,South,Soybeans,Country Elevators,-85.0,-80.0,-82.5,0.0,0.0,0.0,UNCH,cents/bu,F,11.5717,Current
+2026-12-15,3225,NE,East,Soybeans,Country Elevators,-86.0,-62.0,-74.0,0.0,2.0,1.0,UP 2.00-UNCH,cents/bu,F,11.716,Current
+2026-12-15,3225,NE,Central,Soybeans,Country Elevators,-86.0,-70.0,-78.0,0.0,2.0,1.0,UP 2.00-UNCH,cents/bu,F,11.633,Current
+2026-12-15,3463,IN,Northwest,Corn,Country Elevators,-5.0,20.0,7.5,0.0,0.0,0.0,UNCH,cents/bu,H,4.4708,Current
+2026-12-15,3463,IN,Northeast,Corn,Country Elevators,1.0,1.0,1.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.4475,Current
+2026-12-15,3463,IN,Southwest,Corn,Country Elevators,-5.0,-5.0,-5.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.3875,Current
+2026-12-15,3463,IN,North,Corn,Country Elevators,-5.0,4.0,-0.5,,,,,cents/bu,H,4.435,Current
+2026-12-15,3463,IN,East,Corn,Country Elevators,-8.0,12.0,2.0,0.0,2.0,1.0,UNCH-UP 2.00,cents/bu,H,4.4655,Current
+2026-12-15,3463,IN,West,Corn,Country Elevators,-9.0,15.0,3.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.4104,Current
+2026-12-15,3463,IN,Central,Corn,Country Elevators,-34.0,15.0,-9.5,0.0,0.0,0.0,UNCH,cents/bu,H,4.3718,Current
+2026-12-15,3463,IN,North,Corn,Terminal Elevators,5.0,5.0,5.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.4875,Current
+2026-12-15,3463,IN,Ohio River,Corn,Barge,-22.0,13.0,-4.5,0.0,1.0,0.5,UNCH-UP 1.00,cents/bu,H,4.4392,Current
+2026-12-15,3463,IN,Northwest,Soybeans,Country Elevators,-20.0,-20.0,-20.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.205,Current
+2026-12-15,3463,IN,Northeast,Soybeans,Country Elevators,-5.0,-5.0,-5.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.355,Current
+2026-12-15,3463,IN,Southwest,Soybeans,Country Elevators,-4.0,-4.0,-4.0,1.0,1.0,1.0,UP 1.00,cents/bu,F,12.365,Current
+2026-12-15,3463,IN,North,Soybeans,Country Elevators,-20.0,-10.0,-15.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.2675,Current
+2026-12-15,3463,IN,East,Soybeans,Country Elevators,-16.0,-3.0,-9.5,0.0,0.0,0.0,UNCH,cents/bu,F,12.335,Current
+2026-12-15,3463,IN,West,Soybeans,Country Elevators,-20.0,-11.0,-15.5,0.0,5.0,2.5,UP 5.00-UNCH,cents/bu,F,12.26,Current
+2026-12-15,3463,IN,Central,Soybeans,Country Elevators,-27.0,-5.0,-16.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.2336,Current
+2026-12-15,3463,IN,(statewide),Soybeans,Mills & Processors,0.0,5.0,2.5,-5.0,0.0,-2.5,UNCH-DN 5.00,cents/bu,F,12.4425,Current
+2026-12-15,3463,IN,Ohio River,Soybeans,Barge,36.0,36.0,36.0,1.0,1.0,1.0,UP 1.00,cents/bu,F,12.765,Current
+2026-12-15,3463,IN,Ohio River,Soybeans,Barge,12.0,36.0,24.0,0.0,1.0,0.5,UNCH-UP 1.00,cents/bu,F,12.6817,Current
+2026-12-15,2851,OH,East,Corn,Country Elevators,-45.0,-25.0,-35.0,,,,,cents/bu,H,4.0875,Current
+2026-12-15,2851,OH,Toledo - On River,Corn,Terminal Elevators,-5.0,4.0,-0.5,0.0,0.0,0.0,UNCH,cents/bu,H,4.4408,Current
+2026-12-15,2851,OH,Toledo - Off River,Corn,Terminal Elevators,-3.0,-3.0,-3.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.4075,Current
+2026-12-15,2851,OH,Ohio River,Corn,Barge,-16.0,-5.0,-10.5,-3.0,0.0,-1.5,UNCH-DN 3.00,cents/bu,H,4.3408,Current
+2026-12-15,2851,OH,East,Soybeans,Country Elevators,-60.0,-35.0,-47.5,0.0,0.0,0.0,UNCH,cents/bu,F,11.93,Current
+2026-12-15,2851,OH,Central,Soybeans,Country Elevators,0.0,0.0,0.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.405,Current
+2026-12-15,2851,OH,Toledo - On River,Soybeans,Terminal Elevators,-30.0,-30.0,-30.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.105,Current
+2026-12-15,2851,OH,Toledo - Off River,Soybeans,Terminal Elevators,-30.0,-30.0,-30.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.105,Current
+2026-12-15,2851,OH,(statewide),Soybeans,Mills & Processors,-10.0,0.0,-5.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.38,Current
+2026-12-15,2851,OH,Ohio River,Soybeans,Barge,2.0,19.0,10.5,0.0,0.0,0.0,UNCH,cents/bu,F,12.535,Current
+2026-12-15,2932,MO,Northwest,Corn,Country Elevators,-50.0,0.0,-25.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.1875,Current
+2026-12-15,2932,MO,North Central,Corn,Country Elevators,-35.0,-35.0,-35.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.0875,Current
+2026-12-15,2932,MO,Southwest,Corn,Country Elevators,0.0,5.0,2.5,,,,,cents/bu,H,4.4625,Current
+2026-12-15,2932,MO,Central,Corn,Country Elevators,-30.0,-25.0,-27.5,0.0,0.0,0.0,UNCH,cents/bu,H,4.1708,Current
+2026-12-15,2932,MO,West Central,Corn,Country Elevators,-25.0,0.0,-12.5,0.0,0.0,0.0,UNCH,cents/bu,H,4.3125,Current
+2026-12-15,2932,MO,Northeast Missouri,Corn,Barge,-23.0,-22.0,-22.5,-2.0,0.0,-1.0,UNCH-DN 2.00,cents/bu,H,4.2108,Current
+2026-12-15,2932,MO,River Southeast Missouri,Corn,Barge,10.0,21.0,15.5,0.0,0.0,0.0,UNCH,cents/bu,H,4.6025,Current
+2026-12-15,2932,MO,St. Louis MS River,Corn,Mills & Processors,17.0,20.0,18.5,0.0,1.0,0.5,UNCH-UP 1.00,cents/bu,H,4.6225,Current
+2026-12-15,2932,MO,St. Joseph,Corn,Mills & Processors,0.0,0.0,0.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.4375,Current
+2026-12-15,2932,MO,Kansas City,Corn,Mills & Processors,10.0,10.0,10.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.5375,Current
+2026-12-15,2932,MO,Northwest,Soybeans,Country Elevators,-70.0,-25.0,-47.5,0.0,0.0,0.0,UNCH,cents/bu,F,11.93,Current
+2026-12-15,2932,MO,North Central,Soybeans,Country Elevators,-40.0,-40.0,-40.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.005,Current
+2026-12-15,2932,MO,Northeast,Soybeans,Country Elevators,-33.0,-33.0,-33.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.075,Current
+2026-12-15,2932,MO,Southwest,Soybeans,Country Elevators,-40.0,-35.0,-37.5,0.0,0.0,0.0,UNCH,cents/bu,F,12.03,Current
+2026-12-15,2932,MO,Central,Soybeans,Country Elevators,-35.0,-25.0,-30.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.105,Current
+2026-12-15,2932,MO,West Central,Soybeans,Country Elevators,-35.0,-25.0,-30.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.105,Current
+2026-12-15,2932,MO,Northeast Missouri,Soybeans,Barge,-11.0,-5.0,-8.0,-1.0,0.0,-0.5,DN 1.00-UNCH,cents/bu,F,12.335,Current
+2026-12-15,2932,MO,River Southeast Missouri,Soybeans,Barge,41.0,48.0,44.5,0.0,0.0,0.0,UNCH,cents/bu,F,12.8625,Current
+2026-12-15,2932,MO,St. Louis MS River,Soybeans,Mills & Processors,47.0,47.0,47.0,-1.0,0.0,-0.5,UNCH-DN 1.00,cents/bu,F,12.875,Current
+2026-12-15,2932,MO,St. Joseph,Soybeans,Mills & Processors,-40.0,-40.0,-40.0,,,,,cents/bu,F,12.005,Current
+2026-12-15,2932,MO,Kansas City,Soybeans,Mills & Processors,-30.0,5.0,-12.5,0.0,0.0,0.0,UNCH,cents/bu,H,12.23,Current
+2026-12-15,3049,MN,South,Corn,Country Elevators,-60.0,-32.0,-46.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.0208,Current
+2026-12-15,3049,MN,South,Soybeans,Country Elevators,-71.0,-55.0,-63.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.79,Current
+2026-12-15,2886,KS,Northwest,Corn,Country Elevators,-15.0,-15.0,-15.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.2875,Current
+2026-12-15,2886,KS,Southwest,Corn,Country Elevators,5.0,25.0,15.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.5788,Current
+2026-12-15,2886,KS,South,Corn,Country Elevators,10.0,10.0,10.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.5375,Current
+2026-12-15,2886,KS,West,Corn,Country Elevators,-35.0,5.0,-15.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.3375,Current
+2026-12-15,2886,KS,Central,Corn,Country Elevators,-35.0,-35.0,-35.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.0875,Current
+2026-12-15,2886,KS,Northeast,Corn,Terminal Elevators,-15.0,-15.0,-15.0,-5.0,-5.0,-5.0,DN 5.00,cents/bu,H,4.2875,Current
+2026-12-15,2886,KS,Southeast,Corn,Terminal Elevators,-45.0,-45.0,-45.0,0.0,0.0,0.0,UNCH,cents/bu,H,3.9875,Current
+2026-12-15,2886,KS,North,Corn,Terminal Elevators,-45.0,-45.0,-45.0,0.0,0.0,0.0,UNCH,cents/bu,H,3.9875,Current
+2026-12-15,2886,KS,South,Corn,Terminal Elevators,-44.0,-20.0,-32.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.105,Current
+2026-12-15,2886,KS,East,Corn,Terminal Elevators,-35.0,-35.0,-35.0,5.0,5.0,5.0,UP 5.00,cents/bu,H,4.0875,Current
+2026-12-15,2886,KS,Central,Corn,Terminal Elevators,-40.0,-40.0,-40.0,0.0,5.0,2.5,UP 5.00-UNCH,cents/bu,H,4.0375,Current
+2026-12-15,2886,KS,Northwest,Soybeans,Country Elevators,-95.0,-95.0,-95.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.455,Current
+2026-12-15,2886,KS,Southwest,Soybeans,Country Elevators,-70.0,-70.0,-70.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.705,Current
+2026-12-15,2886,KS,South,Soybeans,Country Elevators,-70.0,-70.0,-70.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.705,Current
+2026-12-15,2886,KS,West,Soybeans,Country Elevators,-110.0,-110.0,-110.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.305,Current
+2026-12-15,2886,KS,Northeast,Soybeans,Terminal Elevators,-15.0,-15.0,-15.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.255,Current
+2026-12-15,2886,KS,Southeast,Soybeans,Terminal Elevators,-50.0,-50.0,-50.0,5.0,5.0,5.0,UP 5.00,cents/bu,F,11.905,Current
+2026-12-15,2886,KS,North,Soybeans,Terminal Elevators,-60.0,-60.0,-60.0,0.0,0.0,0.0,UNCH,cents/bu,H,11.755,Current
+2026-12-15,2886,KS,South,Soybeans,Terminal Elevators,-52.0,-5.0,-28.5,-3.0,0.0,-1.5,DN 3.00-UNCH,cents/bu,F,12.053,Current
+2026-12-15,2886,KS,East,Soybeans,Terminal Elevators,-50.0,-50.0,-50.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.905,Current
+2026-12-15,2886,KS,Central,Soybeans,Terminal Elevators,-45.0,-40.0,-42.5,0.0,0.0,0.0,UNCH,cents/bu,H,11.9717,Current
+2026-12-15,2886,KS,Southeast,Soybeans,Mills & Processors,10.0,10.0,10.0,-10.0,-10.0,-10.0,DN 10.00,cents/bu,H,12.455,Current
+2026-12-15,2886,KS,South,Soybeans,Mills & Processors,15.0,15.0,15.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.555,Current
+2026-12-15,2886,KS,East,Soybeans,Mills & Processors,10.0,10.0,10.0,0.0,0.0,0.0,UNCH,cents/bu,H,12.455,Current
+2026-12-15,2892,KY,Purchase,Corn,Country Elevators,15.0,15.0,15.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.5875,Current
+2026-12-15,2892,KY,Green River,Corn,Country Elevators,0.0,0.0,0.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.4375,Current
+2026-12-15,2892,KY,Pennyrile,Corn,Country Elevators,-20.0,8.0,-6.0,-1.0,0.0,-0.5,UNCH-DN 1.00,cents/bu,H,4.3258,Current
+2026-12-15,2892,KY,Louisville,Corn,Country Elevators,-21.0,-21.0,-21.0,,,,,cents/bu,H,4.2275,Current
+2026-12-15,2892,KY,Bluegrass,Corn,Country Elevators,-25.0,-25.0,-25.0,,,,,cents/bu,H,4.1875,Current
+2026-12-15,2892,KY,Ohio River - Upper,Corn,Barge,-16.0,-5.0,-10.5,-3.0,0.0,-1.5,UNCH-DN 3.00,cents/bu,H,4.3325,Current
+2026-12-15,2892,KY,Ohio River - Lower,Corn,Barge,-7.0,13.0,3.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.5125,Current
+2026-12-15,2892,KY,Purchase,Corn,Barge,4.0,32.0,18.0,6.0,14.0,10.0,UP 6.00-UP 14.00,cents/bu,H,4.61,Current
+2026-12-15,2892,KY,Purchase,Soybeans,Country Elevators,30.0,30.0,30.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.705,Current
+2026-12-15,2892,KY,Green River,Soybeans,Country Elevators,-30.0,-30.0,-30.0,15.0,15.0,15.0,UP 15.00,cents/bu,F,12.105,Current
+2026-12-15,2892,KY,Pennyrile,Soybeans,Country Elevators,-15.0,35.0,10.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.355,Current
+2026-12-15,2892,KY,Louisville,Soybeans,Country Elevators,-63.0,-63.0,-63.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.775,Current
+2026-12-15,2892,KY,Bluegrass,Soybeans,Country Elevators,-50.0,-50.0,-50.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.905,Current
+2026-12-15,2892,KY,Ohio River - Upper,Soybeans,Barge,19.0,20.0,19.5,-2.0,0.0,-1.0,UNCH-DN 2.00,cents/bu,F,12.6,Current
+2026-12-15,2892,KY,Ohio River - Lower,Soybeans,Barge,20.0,40.0,30.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.705,Current
+2026-12-15,2892,KY,Purchase,Soybeans,Barge,28.0,48.0,38.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.7875,Current
+2026-12-15,2960,AR,"Mississippi River Elaine, AR",Corn,Country Elevators,20.0,20.0,20.0,0.0,0.0,0.0,UNCH,cents/bu,H,0.0125,Current
+2026-12-15,2960,AR,"Helena, AR",Corn,Country Elevators,20.0,20.0,20.0,0.0,0.0,0.0,UNCH,cents/bu,H,0.0125,Current
+2026-12-15,2960,AR,"Osceola, AR",Corn,Country Elevators,14.0,14.0,14.0,0.0,0.0,0.0,UNCH,cents/bu,H,0.0125,Current
+2026-12-15,2960,AR,"West Memphis, AR",Corn,Country Elevators,23.0,23.0,23.0,0.0,0.0,0.0,UNCH,cents/bu,H,0.0125,Current
+2026-12-15,2960,AR,"East Jonesboro, AR",Soybeans,Country Elevators,-45.0,-45.0,-45.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.955,Current
+2026-12-15,2960,AR,"Pendleton, AR",Soybeans,Country Elevators,-20.0,-20.0,-20.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.205,Current
+2026-12-15,2960,AR,"Wheatley, AR",Soybeans,Country Elevators,-30.0,-30.0,-30.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.105,Current
+2026-12-15,2960,AR,"Arkansas River Des Arc, AR",Soybeans,Country Elevators,-35.0,-35.0,-35.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.055,Current
+2026-12-15,2960,AR,"Mississippi River Elaine, AR",Soybeans,Country Elevators,52.0,52.0,52.0,0.0,0.0,0.0,UNCH,cents/bu,F,0.135,Current
+2026-12-15,2960,AR,"Helena, AR",Soybeans,Country Elevators,52.0,52.0,52.0,0.0,0.0,0.0,UNCH,cents/bu,F,0.135,Current
+2026-12-15,2960,AR,"Osceola, AR",Soybeans,Country Elevators,50.0,50.0,50.0,0.0,0.0,0.0,UNCH,cents/bu,F,0.135,Current
+2026-12-15,2960,AR,"West Memphis, AR",Soybeans,Country Elevators,48.0,48.0,48.0,0.0,0.0,0.0,UNCH,cents/bu,F,0.135,Current
+2026-12-15,2960,AR,"Stuttgart, AR",Soybeans,Mills & Processors,-20.0,-20.0,-20.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.205,Current
+2026-12-15,3100,OK,"Northwest Hooker, OK",Corn,Country Elevators,40.0,40.0,40.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.8375,Current
+2026-12-15,3100,OK,"Keyes, OK",Corn,Country Elevators,35.0,35.0,35.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.7875,Current
+2026-12-15,3100,OK,"North Central Manchester, OK",Corn,Country Elevators,-45.0,-45.0,-45.0,0.0,0.0,0.0,UNCH,cents/bu,H,3.9875,Current
+2026-12-15,3100,OK,"Medford, OK",Corn,Country Elevators,-45.0,-45.0,-45.0,0.0,0.0,0.0,UNCH,cents/bu,H,3.9875,Current
+2026-12-15,3100,OK,"Ponca City, OK",Corn,Country Elevators,-45.0,-45.0,-45.0,-5.0,-5.0,-5.0,DN 5.00,cents/bu,H,3.9875,Current
+2026-12-15,3100,OK,"Southwest Lawton, OK",Corn,Country Elevators,25.0,25.0,25.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.6875,Current
+2026-12-15,3100,OK,"West Weatherford, OK",Corn,Country Elevators,10.0,10.0,10.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.5375,Current
+2026-12-15,3100,OK,"Northwest Buffalo, OK",Soybeans,Country Elevators,-70.0,-70.0,-70.0,,,,,cents/bu,H,11.655,Current
+2026-12-15,3100,OK,"Hooker, OK",Soybeans,Country Elevators,-100.0,-100.0,-100.0,,,,,cents/bu,H,11.355,Current
+2026-12-15,3100,OK,"North Central Alva, OK",Soybeans,Country Elevators,-55.0,-55.0,-55.0,,,,,cents/bu,H,11.805,Current
+2026-12-15,3100,OK,"Manchester, OK",Soybeans,Country Elevators,-50.0,-50.0,-50.0,,,,,cents/bu,H,11.855,Current
+2026-12-15,3100,OK,"Medford, OK",Soybeans,Country Elevators,-55.0,-55.0,-55.0,,,,,cents/bu,H,11.805,Current
+2026-12-15,3100,OK,"Ponca City, OK",Soybeans,Country Elevators,-55.0,-55.0,-55.0,,,,,cents/bu,H,11.805,Current
+2026-12-15,3100,OK,"West Weatherford, OK",Soybeans,Country Elevators,-75.0,-75.0,-75.0,,,,,cents/bu,H,11.605,Current
+2026-12-15,3100,OK,"Central Stillwater, OK",Soybeans,Country Elevators,-48.0,-48.0,-48.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.925,Current
+2026-12-15,2912,CO,North Central,Corn,Country Elevators,75.0,85.0,80.0,0.0,0.0,0.0,UNCH,cents/bu,H,5.2375,Current
+2026-12-15,2912,CO,Northeast,Corn,Country Elevators,0.0,35.0,17.5,0.0,0.0,0.0,UNCH,cents/bu,H,4.617,Current
+2026-12-15,2912,CO,Southeast,Corn,Country Elevators,-20.0,0.0,-10.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.3375,Current
+2026-12-15,2912,CO,East,Corn,Country Elevators,12.0,45.0,28.5,0.0,0.0,0.0,UNCH,cents/bu,H,4.7075,Current
+2026-12-15,2912,CO,Northeast,Soybeans,Country Elevators,-90.0,-90.0,-90.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.505,Current
+2026-12-15,2912,CO,East,Soybeans,Country Elevators,-90.0,-90.0,-90.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.505,Current
+2026-12-15,3088,TN,Northwest,Corn,Country Elevators,-10.0,0.0,-5.0,,,,,cents/bu,H,4.3708,Current
+2026-12-15,3088,TN,North Central,Corn,Country Elevators,-25.0,-20.0,-22.5,0.0,0.0,0.0,UNCH,cents/bu,H,4.2125,Current
+2026-12-15,3088,TN,South Central,Corn,Country Elevators,40.0,40.0,40.0,0.0,0.0,0.0,UNCH,cents/bu,H,0.0125,Current
+2026-12-15,3088,TN,West,Corn,Country Elevators,40.0,40.0,40.0,0.0,0.0,0.0,UNCH,cents/bu,H,0.0125,Current
+2026-12-15,3088,TN,West Central,Corn,Country Elevators,0.0,0.0,0.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.4375,Current
+2026-12-15,3088,TN,West,Corn,Terminal Elevators,25.0,26.0,25.5,0.0,0.0,0.0,UNCH,cents/bu,H,4.6925,Current
+2026-12-15,3088,TN,Mississippi River,Corn,Barge,18.0,22.0,20.0,0.0,1.0,0.5,UP 1.00-UNCH,cents/bu,H,4.6375,Current
+2026-12-15,3088,TN,Northwest,Soybeans,Country Elevators,-25.0,-20.0,-22.5,,,,,cents/bu,H,12.155,Current
+2026-12-15,3088,TN,North Central,Soybeans,Country Elevators,-15.0,20.0,2.5,0.0,0.0,0.0,UNCH,cents/bu,F,12.43,Current
+2026-12-15,3088,TN,South Central,Soybeans,Country Elevators,10.0,10.0,10.0,0.0,0.0,0.0,UNCH,cents/bu,F,0.135,Current
+2026-12-15,3088,TN,West Central,Soybeans,Country Elevators,25.0,25.0,25.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.655,Current
+2026-12-15,3088,TN,West,Soybeans,Terminal Elevators,51.0,60.0,55.5,0.0,0.0,0.0,UNCH,cents/bu,F,12.96,Current
+2026-12-15,3088,TN,Mississippi River,Soybeans,Barge,47.0,48.0,47.5,0.0,0.0,0.0,UNCH,cents/bu,F,12.8775,Current
+2026-12-15,3156,NC,"Southeast Autryville, NC",Corn,Country Elevators,50.0,50.0,50.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.9375,Current
+2026-12-15,3156,NC,"Rose Hill, NC",Corn,Country Elevators,75.0,75.0,75.0,0.0,0.0,0.0,UNCH,cents/bu,H,5.1875,Current
+2026-12-15,3156,NC,"North Ararat, NC",Corn,Country Elevators,1.0,1.0,1.0,,,,,cents/bu,H,0.185,Current
+2026-12-15,3156,NC,"West Shelby, NC",Corn,Country Elevators,30.0,30.0,30.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.7375,Current
+2026-12-15,3156,NC,"Coastal Elizabeth City, NC",Corn,Country Elevators,15.0,15.0,15.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.5875,Current
+2026-12-15,3156,NC,"Warsaw, NC",Corn,Country Elevators,95.0,95.0,95.0,0.0,0.0,0.0,UNCH,cents/bu,H,5.3875,Current
+2026-12-15,3156,NC,"Nashville, NC",Corn,Mills & Processors,100.0,100.0,100.0,0.0,0.0,0.0,UNCH,cents/bu,H,5.4375,Current
+2026-12-15,3156,NC,"Southeast Bladenboro, NC",Corn,Mills & Processors,1.15,1.15,1.15,0.0,0.0,0.0,UNCH,cents/bu,H,4.449,Current
+2026-12-15,3156,NC,"Laurinburg, NC",Corn,Mills & Processors,1.25,1.25,1.25,0.0,0.0,0.0,UNCH,cents/bu,H,4.45,Current
+2026-12-15,3156,NC,"Pantego, NC",Corn,Mills & Processors,40.0,40.0,40.0,0.0,0.0,0.0,UNCH,cents/bu,H,0.0125,Current
+2026-12-15,3156,NC,"Warsaw, NC",Corn,Mills & Processors,75.0,75.0,75.0,0.0,0.0,0.0,UNCH,cents/bu,H,5.1875,Current
+2026-12-15,3156,NC,"Coastal Creswell, NC",Corn,Mills & Processors,50.0,50.0,50.0,,,,,cents/bu,H,4.9375,Current
+2026-12-15,3156,NC,"Southeast Autryville, NC",Soybeans,Country Elevators,-40.0,-40.0,-40.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.005,Current
+2026-12-15,3156,NC,"Bladenboro, NC",Soybeans,Country Elevators,-10.0,-10.0,-10.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.305,Current
+2026-12-15,3156,NC,"Calypso, NC",Soybeans,Country Elevators,-30.0,-30.0,-30.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.105,Current
+2026-12-15,3156,NC,"Chadbourn, NC",Soybeans,Country Elevators,0.0,0.0,0.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.405,Current
+2026-12-15,3156,NC,"Clinton, NC",Soybeans,Country Elevators,-30.0,-30.0,-30.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.105,Current
+2026-12-15,3156,NC,"Four Oaks, NC",Soybeans,Country Elevators,0.0,0.0,0.0,30.0,30.0,30.0,UP 30.00,cents/bu,F,12.405,Current
+2026-12-15,3156,NC,"Red Springs, NC",Soybeans,Country Elevators,0.0,0.0,0.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.405,Current
+2026-12-15,3156,NC,"Walstonburg, NC",Soybeans,Country Elevators,-25.0,-25.0,-25.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.155,Current
+2026-12-15,3156,NC,"Whiteville, NC",Soybeans,Country Elevators,15.0,15.0,15.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.555,Current
+2026-12-15,3156,NC,"North Ararat, NC",Soybeans,Country Elevators,-1.0,-1.0,-1.0,0.0,0.0,0.0,UNCH,cents/bu,F,0.135,Current
+2026-12-15,3156,NC,"West Shelby, NC",Soybeans,Country Elevators,-65.0,-65.0,-65.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.755,Current
+2026-12-15,3156,NC,"Central La Grange, NC",Soybeans,Country Elevators,-40.0,-40.0,-40.0,0.0,0.0,0.0,UNCH,cents/bu,F,0.135,Current
+2026-12-15,3156,NC,"Coastal Elizabeth City, NC",Soybeans,Country Elevators,-35.0,-35.0,-35.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.055,Current
+2026-12-15,3156,NC,"Hobbsville, NC",Soybeans,Country Elevators,0.0,0.0,0.0,0.0,0.0,0.0,UNCH,cents/bu,F,0.135,Current
+2026-12-15,3156,NC,"Warsaw, NC",Soybeans,Country Elevators,-40.0,-40.0,-40.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.005,Current
+2026-12-15,3156,NC,"Northeast Cofield, NC",Soybeans,Mills & Processors,0.0,0.0,0.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.405,Current
+2026-12-15,3156,NC,"Southeast Fayetteville, NC",Soybeans,Mills & Processors,45.0,45.0,45.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.855,Current
+2026-12-15,3156,NC,"Selma, NC",Soybeans,Mills & Processors,25.0,25.0,25.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.655,Current
+2026-12-15,3167,VA,Norfolk Producer,Corn,Country Elevators,5.0,5.0,5.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.4875,Current
+2026-12-15,3167,VA,Area Petersburg Area,Corn,Country Elevators,0.0,0.0,0.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.4375,Current
+2026-12-15,3167,VA,Middle Peninsula,Corn,Country Elevators,-10.0,-10.0,-10.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.3375,Current
+2026-12-15,3167,VA,Area Harrisonburg Area,Corn,Country Elevators,75.0,80.0,77.5,,,,,cents/bu,H,5.2208,Current
+2026-12-15,3167,VA,Wakefield Area,Corn,Country Elevators,20.0,45.0,32.5,0.0,5.0,2.5,UNCH-UP 5.00,cents/bu,H,4.7625,Current
+2026-12-15,3167,VA,Eastern Shore,Corn,Country Elevators,3.0,3.0,3.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.4675,Current
+2026-12-15,3167,VA,Norfolk Terminal,Corn,Terminal Elevators,40.0,40.0,40.0,0.0,0.0,0.0,UNCH,cents/bu,H,4.8375,Current
+2026-12-15,3167,VA,Norfolk Producer,Soybeans,Country Elevators,0.0,0.0,0.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.405,Current
+2026-12-15,3167,VA,Area Petersburg Area,Soybeans,Country Elevators,-15.0,-15.0,-15.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.255,Current
+2026-12-15,3167,VA,Middle Peninsula,Soybeans,Country Elevators,-45.0,-45.0,-45.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.955,Current
+2026-12-15,3167,VA,Area Harrisonburg Area,Soybeans,Country Elevators,-75.0,-75.0,-75.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.655,Current
+2026-12-15,3167,VA,Wakefield Area,Soybeans,Country Elevators,20.0,25.0,22.5,0.0,0.0,0.0,UNCH,cents/bu,F,12.63,Current
+2026-12-15,3167,VA,Eastern Shore,Soybeans,Country Elevators,-104.0,-94.0,-99.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.415,Current
+2026-12-15,3167,VA,Norfolk Terminal,Soybeans,Terminal Elevators,45.0,45.0,45.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.855,Current
+2026-12-15,3167,VA,Area Richmond Area,Soybeans,Terminal Elevators,5.0,5.0,5.0,0.0,0.0,0.0,UNCH,cents/bu,F,12.455,Current
+2026-12-15,3186,SD,North Central,Corn,Country Elevators,-85.0,-75.0,-80.0,0.0,0.0,0.0,UNCH,cents/bu,H,3.6404,Current
+2026-12-15,3186,SD,Northeast,Corn,Country Elevators,-92.0,-65.0,-78.5,0.0,0.0,0.0,UNCH,cents/bu,H,3.6342,Current
+2026-12-15,3186,SD,Southeast,Corn,Country Elevators,-60.0,-40.0,-50.0,0.0,0.0,0.0,UNCH,cents/bu,H,3.9413,Current
+2026-12-15,3186,SD,Central,Corn,Country Elevators,-90.0,-75.0,-82.5,0.0,0.0,0.0,UNCH,cents/bu,H,3.6375,Current
+2026-12-15,3186,SD,East Central,Corn,Country Elevators,-90.0,-45.0,-67.5,0.0,0.0,0.0,UNCH,cents/bu,H,3.7787,Current
+2026-12-15,3186,SD,North Central,Soybeans,Country Elevators,-75.0,-50.0,-62.5,0.0,0.0,0.0,UNCH,cents/bu,H,11.7217,Current
+2026-12-15,3186,SD,Northeast,Soybeans,Country Elevators,-90.0,-65.0,-77.5,0.0,0.0,0.0,UNCH,cents/bu,H,11.5806,Current
+2026-12-15,3186,SD,Southeast,Soybeans,Country Elevators,-69.0,-42.0,-55.5,0.0,0.0,0.0,UNCH,cents/bu,H,11.8235,Current
+2026-12-15,3186,SD,Central,Soybeans,Country Elevators,-75.0,-65.0,-70.0,0.0,0.0,0.0,UNCH,cents/bu,H,11.6383,Current
+2026-12-15,3186,SD,East Central,Soybeans,Country Elevators,-85.0,-30.0,-57.5,0.0,0.0,0.0,UNCH,cents/bu,H,11.7419,Current
+2026-12-15,3239,WY,Southeast,Corn,Country Elevators,0.0,25.0,12.5,0.0,0.0,0.0,UNCH,cents/bu,H,4.6042,Current
+2026-12-15,3878,ND,Northwest,Corn,Country Elevators,-80.0,-80.0,-80.0,0.0,0.0,0.0,UNCH,cents/bu,H,3.6375,Current
+2026-12-15,3878,ND,North Central,Corn,Country Elevators,-80.0,-70.0,-75.0,0.0,0.0,0.0,UNCH,cents/bu,H,3.6708,Current
+2026-12-15,3878,ND,Northeast,Corn,Country Elevators,-95.0,-75.0,-85.0,0.0,0.0,0.0,UNCH,cents/bu,H,3.6,Current
+2026-12-15,3878,ND,Central,Corn,Country Elevators,-80.0,-55.0,-67.5,0.0,5.0,2.5,UNCH-UP 5.00,cents/bu,H,3.7542,Current
+2026-12-15,3878,ND,East Central,Corn,Country Elevators,-80.0,-55.0,-67.5,0.0,5.0,2.5,UNCH-UP 5.00,cents/bu,H,3.7688,Current
+2026-12-15,3878,ND,Northwest,Soybeans,Country Elevators,-65.0,-65.0,-65.0,,,,,cents/bu,H,11.705,Current
+2026-12-15,3878,ND,North Central,Soybeans,Country Elevators,-65.0,-50.0,-57.5,,,,,cents/bu,H,11.7675,Current
+2026-12-15,3878,ND,Northeast,Soybeans,Country Elevators,-80.0,-60.0,-70.0,0.0,0.0,0.0,UNCH,cents/bu,H,11.6675,Current
+2026-12-15,3878,ND,Central,Soybeans,Country Elevators,-65.0,-45.0,-55.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.805,Current
+2026-12-15,3878,ND,East Central,Soybeans,Country Elevators,-50.0,-50.0,-50.0,,,,,cents/bu,H,11.8967,Current
+2026-12-15,3046,MN,Minneapolis,Soybeans,Terminal Elevators,-70.0,-40.0,-55.0,0.0,0.0,0.0,UNCH,cents/bu,F,11.855,Current
