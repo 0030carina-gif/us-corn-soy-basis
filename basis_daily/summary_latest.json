@@ -1,42 +1,42 @@
 {
-  "report_date": "2026-12-22",
-  "prior_date": "2026-12-21",
-  "updated_at": "2026-12-23 08:43:32 CST",
+  "report_date": "2026-12-23",
+  "prior_date": "2026-12-22",
+  "updated_at": "2026-12-24 08:43:52 CST",
   "series": {
     "il_country_corn": {
       "state": "IL",
       "commodity": "Corn",
       "channel": "Country Elevators",
-      "basis_mid": -21.29,
+      "basis_mid": -20.86,
       "prior_mid": -21.29,
-      "delta": 0.0,
+      "delta": 0.43,
       "unit": "cents/bu"
     },
     "il_country_soy": {
       "state": "IL",
       "commodity": "Soybeans",
       "channel": "Country Elevators",
-      "basis_mid": -16.43,
-      "prior_mid": -16.14,
-      "delta": -0.29,
+      "basis_mid": -16.36,
+      "prior_mid": -16.43,
+      "delta": 0.07,
       "unit": "cents/bu"
     },
     "il_mills_corn": {
       "state": "IL",
       "commodity": "Corn",
       "channel": "Mills & Processors",
-      "basis_mid": 6.0,
+      "basis_mid": 5.25,
       "prior_mid": 6.0,
-      "delta": 0.0,
+      "delta": -0.75,
       "unit": "cents/bu"
     },
     "il_mills_soy": {
       "state": "IL",
       "commodity": "Soybeans",
       "channel": "Mills & Processors",
-      "basis_mid": 10.0,
+      "basis_mid": 8.5,
       "prior_mid": 10.0,
-      "delta": 0.0,
+      "delta": -1.5,
       "unit": "cents/bu"
     },
     "il_barge_corn": {
@@ -44,8 +44,8 @@
       "commodity": "Corn",
       "channel": "Barge",
       "basis_mid": -7.5,
-      "prior_mid": -5.33,
-      "delta": -2.17,
+      "prior_mid": -7.5,
+      "delta": 0.0,
       "unit": "cents/bu"
     },
     "il_barge_soy": {
@@ -53,16 +53,16 @@
       "commodity": "Soybeans",
       "channel": "Barge",
       "basis_mid": 20.83,
-      "prior_mid": 21.17,
-      "delta": -0.34,
+      "prior_mid": 20.83,
+      "delta": 0.0,
       "unit": "cents/bu"
     },
     "ia_country_corn": {
       "state": "IA",
       "commodity": "Corn",
       "channel": "Country Elevators",
-      "basis_mid": -29.5,
-      "prior_mid": -30.0,
+      "basis_mid": -29.0,
+      "prior_mid": -29.5,
       "delta": 0.5,
       "unit": "cents/bu"
     },
@@ -70,9 +70,9 @@
       "state": "IA",
       "commodity": "Soybeans",
       "channel": "Country Elevators",
-      "basis_mid": -69.92,
-      "prior_mid": -70.0,
-      "delta": 0.08,
+      "basis_mid": -69.67,
+      "prior_mid": -69.92,
+      "delta": 0.25,
       "unit": "cents/bu"
     },
     "ia_mills_soy": {
@@ -107,8 +107,8 @@
       "commodity": "Corn",
       "channel": "Gulf/Export",
       "basis_mid": 77.5,
-      "prior_mid": 78.5,
-      "delta": -1.0,
+      "prior_mid": 77.5,
+      "delta": 0.0,
       "unit": "cents/bu"
     },
     "gulf_export_soy": {
@@ -116,35 +116,35 @@
       "commodity": "Soybeans",
       "channel": "Gulf/Export",
       "basis_mid": 114.0,
-      "prior_mid": 114.5,
-      "delta": -0.5,
+      "prior_mid": 114.0,
+      "delta": 0.0,
       "unit": "cents/bu"
     },
     "ne_country_corn": {
       "state": "NE",
       "commodity": "Corn",
       "channel": "Country Elevators",
-      "basis_mid": -24.79,
-      "prior_mid": -25.14,
-      "delta": 0.35,
+      "basis_mid": -23.07,
+      "prior_mid": -24.79,
+      "delta": 1.72,
       "unit": "cents/bu"
     },
     "ne_country_soy": {
       "state": "NE",
       "commodity": "Soybeans",
       "channel": "Country Elevators",
-      "basis_mid": -83.33,
-      "prior_mid": -86.0,
-      "delta": 2.67,
+      "basis_mid": -83.58,
+      "prior_mid": -83.33,
+      "delta": -0.25,
       "unit": "cents/bu"
     },
     "in_country_corn": {
       "state": "IN",
       "commodity": "Corn",
       "channel": "Country Elevators",
-      "basis_mid": 0.86,
+      "basis_mid": 1.0,
       "prior_mid": 0.86,
-      "delta": 0.0,
+      "delta": 0.14,
       "unit": "cents/bu"
     },
     "in_country_soy": {
@@ -169,27 +169,27 @@
       "state": "OH",
       "commodity": "Soybeans",
       "channel": "Country Elevators",
-      "basis_mid": -23.75,
+      "basis_mid": -21.25,
       "prior_mid": -23.75,
-      "delta": 0.0,
+      "delta": 2.5,
       "unit": "cents/bu"
     },
     "mo_country_corn": {
       "state": "MO",
       "commodity": "Corn",
       "channel": "Country Elevators",
-      "basis_mid": -19.5,
+      "basis_mid": -19.0,
       "prior_mid": -19.5,
-      "delta": 0.0,
+      "delta": 0.5,
       "unit": "cents/bu"
     },
     "mo_country_soy": {
       "state": "MO",
       "commodity": "Soybeans",
       "channel": "Country Elevators",
-      "basis_mid": -39.33,
-      "prior_mid": -38.67,
-      "delta": -0.66,
+      "basis_mid": -38.25,
+      "prior_mid": -39.33,
+      "delta": 1.08,
       "unit": "cents/bu"
     },
     "mn_country_corn": {
@@ -197,26 +197,26 @@
       "commodity": "Corn",
       "channel": "Country Elevators",
       "basis_mid": -42.5,
-      "prior_mid": -45.0,
-      "delta": 2.5,
+      "prior_mid": -42.5,
+      "delta": 0.0,
       "unit": "cents/bu"
     },
     "mn_country_soy": {
       "state": "MN",
       "commodity": "Soybeans",
       "channel": "Country Elevators",
-      "basis_mid": -65.0,
-      "prior_mid": -62.5,
-      "delta": -2.5,
+      "basis_mid": -64.5,
+      "prior_mid": -65.0,
+      "delta": 0.5,
       "unit": "cents/bu"
     },
     "ks_country_corn": {
       "state": "KS",
       "commodity": "Corn",
       "channel": "Country Elevators",
-      "basis_mid": -7.0,
-      "prior_mid": -8.0,
-      "delta": 1.0,
+      "basis_mid": -7.5,
+      "prior_mid": -7.0,
+      "delta": -0.5,
       "unit": "cents/bu"
     },
     "ks_country_soy": {
@@ -230,46 +230,46 @@
     }
   },
   "overview": {
-    "Corn|Country Elevators": -10.55,
-    "Corn|Barge": -7.81,
+    "Corn|Country Elevators": -14.55,
+    "Corn|Barge": -7.46,
     "Corn|Gulf/Export": 77.5,
-    "Corn|Mills & Processors": 26.41,
-    "Soybeans|Country Elevators": -41.71,
-    "Soybeans|Barge": 13.77,
+    "Corn|Mills & Processors": 6.6,
+    "Soybeans|Country Elevators": -45.25,
+    "Soybeans|Barge": 13.69,
     "Soybeans|Gulf/Export": 114.0,
-    "Soybeans|Mills & Processors": 2.35
+    "Soybeans|Mills & Processors": -4.15
   },
   "map_states": {
     "IL": {
-      "corn": -21.29,
-      "soy": -16.43
+      "corn": -20.86,
+      "soy": -16.36
     },
     "IA": {
-      "corn": -29.5,
-      "soy": -69.92
+      "corn": -29.0,
+      "soy": -69.67
     },
     "NE": {
-      "corn": -24.79,
-      "soy": -83.33
+      "corn": -23.07,
+      "soy": -83.58
     },
     "MN": {
       "corn": -42.5,
-      "soy": -65.0
+      "soy": -64.5
     },
     "IN": {
-      "corn": 0.86,
+      "corn": 1.0,
       "soy": -12.71
     },
     "OH": {
       "corn": -35.0,
-      "soy": -23.75
+      "soy": -21.25
     },
     "MO": {
-      "corn": -19.5,
-      "soy": -39.33
+      "corn": -19.0,
+      "soy": -38.25
     },
     "KS": {
-      "corn": -7.0,
+      "corn": -7.5,
       "soy": -85.0
     },
     "ND": {
@@ -326,6 +326,10 @@
       {
         "date": "2026-12-22",
         "value": -21.29
+      },
+      {
+        "date": "2026-12-23",
+        "value": -20.86
       }
     ],
     "il_country_soy": [
@@ -360,6 +364,10 @@
       {
         "date": "2026-12-22",
         "value": -16.43
+      },
+      {
+        "date": "2026-12-23",
+        "value": -16.36
       }
     ],
     "gulf_export_corn": [
@@ -393,6 +401,10 @@
       },
       {
         "date": "2026-12-22",
+        "value": 77.5
+      },
+      {
+        "date": "2026-12-23",
         "value": 77.5
       }
     ],
@@ -428,20 +440,24 @@
       {
         "date": "2026-12-22",
         "value": 114.0
+      },
+      {
+        "date": "2026-12-23",
+        "value": 114.0
       }
     ]
   },
   "counts": {
-    "Corn|Country Elevators": 83,
-    "Corn|Mills & Processors": 12,
+    "Corn|Country Elevators": 77,
+    "Corn|Mills & Processors": 5,
     "Corn|Barge": 13,
-    "Soybeans|Country Elevators": 89,
+    "Soybeans|Country Elevators": 74,
     "Soybeans|Terminal Elevators": 14,
-    "Soybeans|Mills & Processors": 13,
+    "Soybeans|Mills & Processors": 10,
     "Soybeans|Barge": 14,
     "Corn|Terminal Elevators": 12,
     "Corn|Gulf/Export": 1,
     "Soybeans|Gulf/Export": 1
   },
-  "row_count_current": 252
+  "row_count_current": 221
 }
