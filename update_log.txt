@@ -263,3 +263,73 @@ unmatched_sheet_count=1
 unmatched_state_count=2
   no_wb: CO/Soybeans/Northeast
   no_wb: CO/Soybeans/East
+=== 2026-12-25 daily ===
+backfill 2026-12-21/22/23 from committed basis_latest.csv snapshots because repo Excel stopped at 2026-12-18
+soy_dir=/workspace/basis_daily_20261225/repo/玉米大豆历史数据/大豆基差
+corn_dir=/workspace/basis_daily_20261225/repo/玉米大豆历史数据/玉米基差
+csv_rows_current=55
+append: Illinois Basis.xlsx :: BargeLoadingElevators_Mississip <- 2026-12-24 mid=46.0 change=0.0
+append: Illinois Basis.xlsx :: BargeLoadingElevators_NorthIlli <- 2026-12-24 mid=4.5 change=1.0
+append: Illinois Basis.xlsx :: BargeLoadingElevators_SouthIlli <- 2026-12-24 mid=13.0 change=0.0
+append: Illinois Basis.xlsx :: CountryElevators_LittleEgypt <- 2026-12-24 mid=17.5 change=0.0
+append: Illinois Basis.xlsx :: CountryElevators_North <- 2026-12-24 mid=-40.5 change=0.0
+append: Illinois Basis.xlsx :: CountryElevators_NorthCentral <- 2026-12-24 mid=-27.0 change=0.0
+append: Illinois Basis.xlsx :: CountryElevators_SouthCentral <- 2026-12-24 mid=-17.0 change=0.0
+append: Illinois Basis.xlsx :: CountryElevators_Southwest <- 2026-12-24 mid=2.0 change=0.0
+append: Illinois Basis.xlsx :: CountryElevators_Wabash <- 2026-12-24 mid=-15.0 change=0.0
+append: Illinois Basis.xlsx :: CountryElevators_West <- 2026-12-24 mid=-34.5 change=0.0
+append: Illinois Basis.xlsx :: MillsandProcessors_Central <- 2026-12-24 mid=8.5 change=0.0
+append: Illinois Basis.xlsx :: TerminalElevators_Chicago <- 2026-12-24 mid=12.5 change=0.0
+saved /workspace/basis_daily_20261225/repo/玉米大豆历史数据/大豆基差/Illinois Basis.xlsx
+append: North Carolina Basis.xlsx :: Country_Bladenboro <- 2026-12-23 mid=-10.0 change=0.0
+append: North Carolina Basis.xlsx :: Country_Calypso <- 2026-12-23 mid=-30.0 change=0.0
+append: North Carolina Basis.xlsx :: Country_Central <- 2026-12-23 mid=-40.0 change=0.0
+append: North Carolina Basis.xlsx :: Country_Chadbourn <- 2026-12-23 mid=0.0 change=0.0
+append: North Carolina Basis.xlsx :: Country_Clinton <- 2026-12-23 mid=-30.0 change=0.0
+append: North Carolina Basis.xlsx :: Country_ElizabethCity <- 2026-12-23 mid=-35.0 change=0.0
+append: North Carolina Basis.xlsx :: Country_FourOaks <- 2026-12-23 mid=-30.0 change=0.0
+append: North Carolina Basis.xlsx :: Country_Hobbsville <- 2026-12-23 mid=0.0 change=0.0
+append: North Carolina Basis.xlsx :: Country_RedSprings <- 2026-12-23 mid=0.0 change=0.0
+append: North Carolina Basis.xlsx :: Country_Southeast <- 2026-12-23 mid=-60.0 change=0.0
+append: North Carolina Basis.xlsx :: Country_Walstonburg <- 2026-12-23 mid=-25.0 change=0.0
+append: North Carolina Basis.xlsx :: Country_Warsaw <- 2026-12-23 mid=-40.0 change=0.0
+append: North Carolina Basis.xlsx :: Country_West <- 2026-12-23 mid=-65.0 change=0.0
+append: North Carolina Basis.xlsx :: Country_Whiteville <- 2026-12-23 mid=15.0 change=0.0
+append: North Carolina Basis.xlsx :: MillsProc_Northeast <- 2026-12-23 mid=0.0 change=0.0
+append: North Carolina Basis.xlsx :: MillsProc_Southeast <- 2026-12-23 mid=45.0 change=0.0
+saved /workspace/basis_daily_20261225/repo/玉米大豆历史数据/大豆基差/North Carolina Basis.xlsx
+append: Illinois Basis.xlsx :: Barge_MississippiRiver <- 2026-12-24 mid=13.0 change=0.0
+append: Illinois Basis.xlsx :: Barge_NorthIllinoisRiver <- 2026-12-24 mid=-21.0 change=0.0
+append: Illinois Basis.xlsx :: Barge_SouthIllinoisRiver <- 2026-12-24 mid=-14.5 change=0.0
+append: Illinois Basis.xlsx :: Country_LittleEgypt <- 2026-12-24 mid=-11.5 change=0.0
+append: Illinois Basis.xlsx :: Country_North <- 2026-12-24 mid=-27.5 change=0.0
+append: Illinois Basis.xlsx :: Country_NorthCentral <- 2026-12-24 mid=-22.5 change=0.0
+append: Illinois Basis.xlsx :: Country_SouthCentral <- 2026-12-24 mid=-20.0 change=0.0
+append: Illinois Basis.xlsx :: Country_Southwest <- 2026-12-24 mid=-26.5 change=0.0
+append: Illinois Basis.xlsx :: Country_Wabash <- 2026-12-24 mid=-11.5 change=0.0
+append: Illinois Basis.xlsx :: Country_West <- 2026-12-24 mid=-26.5 change=0.0
+append: Illinois Basis.xlsx :: MillsProc_Central <- 2026-12-24 mid=-7.0 change=0.0
+append: Illinois Basis.xlsx :: MillsProc_Chicago <- 2026-12-24 mid=17.5 change=0.0
+saved /workspace/basis_daily_20261225/repo/玉米大豆历史数据/玉米基差/Illinois Basis.xlsx
+append: North Carolina Basis.xlsx :: Country_Autryville <- 2026-12-23 mid=50.0 change=0.0
+append: North Carolina Basis.xlsx :: Country_ElizabethCity <- 2026-12-23 mid=15.0 change=0.0
+append: North Carolina Basis.xlsx :: Country_RoseHill <- 2026-12-23 mid=75.0 change=0.0
+append: North Carolina Basis.xlsx :: Country_Shelby <- 2026-12-23 mid=30.0 change=0.0
+append: North Carolina Basis.xlsx :: Country_Warsaw <- 2026-12-23 mid=95.0 change=0.0
+append: North Carolina Basis.xlsx :: MillsProc_Bladenboro <- 2026-12-23 mid=1.15 change=0.0
+append: North Carolina Basis.xlsx :: MillsProc_Cofield <- 2026-12-23 mid=15.0 change=0.0
+append: North Carolina Basis.xlsx :: MillsProc_Creswell <- 2026-12-23 mid=50.0 change=0.0
+append: North Carolina Basis.xlsx :: MillsProc_Laurinburg <- 2026-12-23 mid=1.25 change=0.0
+append: North Carolina Basis.xlsx :: MillsProc_Nashville <- 2026-12-23 mid=100.0 change=0.0
+append: North Carolina Basis.xlsx :: MillsProc_Pantego <- 2026-12-23 mid=40.0 change=0.0
+append: North Carolina Basis.xlsx :: MillsProc_Warsaw <- 2026-12-23 mid=75.0 change=0.0
+saved /workspace/basis_daily_20261225/repo/玉米大豆历史数据/玉米基差/North Carolina Basis.xlsx
+--- summary ---
+  append: 52
+  sheets_touched: 52
+  unmatched: 3
+unmatched_sheet_count=3
+  unmatched: ('no_sheet score=-1.0', 'Soybeans', 'NC', 'Country Elevators', 'North Ararat, NC', '2026-12-23')
+  unmatched: ('no_sheet score=-1.0', 'Soybeans', 'NC', 'Mills & Processors', 'Selma, NC', '2026-12-23')
+  unmatched: ('no_sheet score=-1.0', 'Corn', 'NC', 'Country Elevators', 'North Ararat, NC', '2026-12-23')
+wrote log /workspace/basis_daily_20261225/update_log_new.txt
